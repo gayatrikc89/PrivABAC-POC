@@ -1,4 +1,4 @@
-# PrivABAC proof-of-concept (manuscript PAPER024987-1, Revision 1)
+# PrivABAC proof-of-concept
 
 Prototype and benchmark code behind the evaluation in the manuscript (manuscript sections "Prototype and evaluation methodology" and "Deployment model").
 Everything runs on synthetic fixtures. It is a controlled prototype, not a production wallet or deployment
