@@ -70,18 +70,6 @@ Step 5 unpacks the matrices, builds the Rust benchmark, compiles the public ZK-E
 or run the CLI directly: `privabac_poc/snark/target/release/privabac-snark-cli bench --all --iters 20 --out native.json`
 for the four native relations.
 
-## What a reviewer should expect
-
-Timings depend on the host. The paper's figures come from an Apple M4 (10 logical CPUs, 16 GB RAM). A smaller machine gives
-larger absolute times, with the same ordering and the same deterministic values.
-
-| Paper claim | Command | Must match exactly | Host-dependent |
-|---|---|---|---|
-| Control path 95.27 ms, vertical slice 96.33 ms (Table 7) | `harness` | designs, committee (4,3), 20 iterations, seed 20261130 | wall-clock means and SDs |
-| Nine Groth16 relations, 128-byte proofs (Table 8) | `suite` | constraints: `C_match` 6,267, `C_grant` 12,285, `C_use` 2,874, `C_release` 7,698, `C_acct` 483,443, `C_tls` 193,045, `C_onb` 24,127, `C_revoke` 5,080, `C_audit` 27,350; proof size 128 B | proving 37-800 ms, verification 0.67-1.24 ms (M4) |
-| Matched comparison with ZK-EHR, JsonLogic and JMESPath (Tables 9-10) | `bench` | all engines agree on the eight-record fixture; ZK-EHR has 5 constraints | proving times (M4: 66.74 ms vs 1.19 ms) |
-| Reported statistics are internally consistent | `verify` | all checks pass | none |
-
 ## Troubleshooting
 
 - `missing release CLI`: run step 3 (`cargo build ... -p privabac-snark-cli`) first.
@@ -104,11 +92,3 @@ implemented or measured. Setup keys use a deterministic seed for reproducibility
 relations are fixed-layout fixture instances. Regenerating the matrices from the Circom sources needs Circom 2.2.3 and the pinned
 vendor libraries (`revision/circuits/circom/tools/fetch_vendor.sh`); that path was not re-run for this package.
 
-## Publishing on GitHub
-
-All files are under 100 MB (the largest is `acct.r1cs.gz`, 10 MB), so a normal push works:
-
-    git init && git add . && git commit -m "PrivABAC proof-of-concept, Revision 1"
-    git branch -M main && git remote add origin <repo-url> && git push -u origin main
-
-Keep the repository private or anonymous until the review is complete if the journal uses double-blind review.
