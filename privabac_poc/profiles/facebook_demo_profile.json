@@ -1,0 +1,23 @@
+{
+  "profile_id": "facebook-demo-v1",
+  "platform_name": "Facebook demo profile",
+  "oidc_issuer": "https://facebook.com",
+  "oidc_audience": "privabac-demo",
+  "tls_server_name": "facebook.com",
+  "account_binding_path": "account.app_scoped_subject",
+  "request_url_prefixes": [
+    "https://www.facebook.com/api/graphql-or-profile-endpoint-demo"
+  ],
+  "allowed_reveal_paths": [
+    "account.app_scoped_subject",
+    "profile.name",
+    "profile.age",
+    "profile.city",
+    "profile.friends"
+  ],
+  "accepted_notary_fingerprints": [
+    "fixture-notary-key-sha256:4a3f"
+  ],
+  "max_snapshot_age_seconds": 7776000,
+  "require_mpc_tls": true
+}

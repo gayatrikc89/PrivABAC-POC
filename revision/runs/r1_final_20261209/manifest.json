@@ -1,0 +1,253 @@
+{
+  "adapter_metadata": {
+    "consent_log": {
+      "fields": [
+        "statement.bank_name"
+      ],
+      "name": "consent_log",
+      "signature": "Ed25519",
+      "version": "2"
+    },
+    "fixture_commit_only": {
+      "fields": [
+        "statement.bank_name"
+      ],
+      "fixture": "$HOME/Downloads/_privabac_repo/r1-bench/privabac_poc/fixtures/aa_income_tlsnotary_presentation.json",
+      "name": "fixture_commit_only",
+      "profile": "$HOME/Downloads/_privabac_repo/r1-bench/privabac_poc/profiles/aa_income_demo_profile.json",
+      "version": "2"
+    },
+    "managed_abac": {
+      "name": "managed_abac",
+      "predicate": {
+        "field": "statement.monthly_income",
+        "threshold": 100000,
+        "type": "numeric_gt"
+      },
+      "version": "1"
+    },
+    "privabac_control": {
+      "committee": {
+        "n": 4,
+        "t": 3
+      },
+      "fixture": "$HOME/Downloads/_privabac_repo/r1-bench/privabac_poc/fixtures/aa_income_tlsnotary_presentation.json",
+      "mode": "raw-field",
+      "name": "privabac_control",
+      "profile": "$HOME/Downloads/_privabac_repo/r1-bench/privabac_poc/profiles/aa_income_demo_profile.json",
+      "version": "1"
+    },
+    "privabac_vertical": {
+      "committee": {
+        "n": 4,
+        "t": 3
+      },
+      "name": "privabac_vertical",
+      "version": "1"
+    }
+  },
+  "artifact_hashes": {
+    "privabac_poc/privabac_poc/bench.py": "66f89a2d9b2a1905fadacb98795fd2ac5aca02fc3bba592e0f0e3057a659080f",
+    "privabac_poc/privabac_poc/bench_circuits.py": "bc6dabda8121a9b0bfb98447c4a489127d6f8f5e4d611a1e09f4f0c7858cc04a",
+    "privabac_poc/privabac_poc/bench_harness/__init__.py": "1968f1385896986c493a0b8a4d14404d1e3bcd41c50d852c74189c572f83acfa",
+    "privabac_poc/privabac_poc/bench_harness/__main__.py": "3371e5aefb63db9d4dbf67dcf569ab0f9f9435e3611e63d907de91f7ba9ced77",
+    "privabac_poc/privabac_poc/bench_harness/adapters/__init__.py": "ff5c121f69d43939423c1e627bfe9e922bc38e90db11293f0ad71d91c0b047da",
+    "privabac_poc/privabac_poc/bench_harness/adapters/consent_log.py": "ca260812ea48b19462e8ce0e584042daf11375602beb96c0600a1eece0fd2500",
+    "privabac_poc/privabac_poc/bench_harness/adapters/managed_abac.py": "25ab1bdd298cca3cbfc45bcaf4dc923688d76684859a0982abfb94c674868787",
+    "privabac_poc/privabac_poc/bench_harness/adapters/privabac.py": "7a017a0f25948d6a61d2da1427b24916e71dc5e5fced4739402c886a6fa80e8d",
+    "privabac_poc/privabac_poc/bench_harness/adapters/zktls_only.py": "92e86fd9d15e7d222e6e63c12db1a4c3481d2c0cf57467847ca720d651902516",
+    "privabac_poc/privabac_poc/bench_harness/configs/designs.json": "278004ba17302f823fe5a0560d51aa95ec8c6bb8fc18142cd05a17000a186de8",
+    "privabac_poc/privabac_poc/bench_harness/configs/workloads/aa_income.json": "b0f5e3109a3c3d9714eae63bc74001422388b5b4fddf8bec685f1ed6b0f6dbbc",
+    "privabac_poc/privabac_poc/bench_harness/configs/workloads/facebook_profile.json": "38b5af65164608c67da14ec282cbf036edb1203c5cacf9826c384732c2794fcd",
+    "privabac_poc/privabac_poc/bench_harness/manifest.py": "2e8600ddbdb2a1a27cf1dc0ec4b698668e74722d108b5a0060f0515eaca776f8",
+    "privabac_poc/privabac_poc/bench_harness/models.py": "b413df258ff02dd916fcd1729da08c8e471a7b984396c81ee530489ef5566158",
+    "privabac_poc/privabac_poc/bench_harness/report.py": "bfed38df19ef9bc285f9b18e5a4149a38202b3849f53dfa48e6a137ed91099ec",
+    "privabac_poc/privabac_poc/bench_harness/runner.py": "f096cb9fdcac6421ff865b412ce3e8fd997797b7b48ee6669a25f3407e18fc70",
+    "privabac_poc/privabac_poc/bench_harness/stats.py": "1997e6c23980cf2913cc5e600fec7b1289cc6390185f9793ab0a3d40da2c4297",
+    "privabac_poc/privabac_poc/circuits.py": "46f59fd2dda9ab0b189c4971260309829fb67514757d0df219514ab6e7e222bd",
+    "privabac_poc/privabac_poc/crypto.py": "f50862c33b1c5859db60256cc8bdcb56ef89cb01c754c8f535f48f9d4e92ce37",
+    "privabac_poc/privabac_poc/demo.py": "3b0e156fbf4f6550b2e593de5059e6828c1c190ada8939a75d74d9df1cf580ad",
+    "privabac_poc/privabac_poc/ledger.py": "99f3edfbc80b9219db36f934494d30c0c32135b490544d698dd750218537202a",
+    "privabac_poc/privabac_poc/networked.py": "a3c3a262a89281a9872c2cad4300a5c16b5a08fd195792c30a99349de6b17356",
+    "privabac_poc/privabac_poc/oidc_fixture.py": "2123089cdf9c6ea6081efadcb54bb0d1c55a212751ffab7eb6e5912119f8bf65",
+    "privabac_poc/privabac_poc/profile.py": "90309b79b431caee7e2c1646e64c52544794726a63a96b5cf59350ff2a2006c7",
+    "privabac_poc/privabac_poc/protocol.py": "38dbaa7ee68fe235f26d112faf325f856dfa7cee688b48d389a60552ca450d6b",
+    "privabac_poc/privabac_poc/snark_profile.py": "74153d6d1587605f16bc1c961c7e37acb9ca59e7845be78666791657e6d8e53f",
+    "privabac_poc/privabac_poc/tlsnotary_adapter.py": "79227ac1ab0f4708e9e5fdb832d5231e0d124497dd74bbd95172ad663cd3b918",
+    "privabac_poc/privabac_poc/vertical_slice.py": "7cfd759e004342f1d49266d1c582be7560d3049e9ea5919b9dc323fadb12bd0c",
+    "privabac_poc/profiles/aa_income_demo_profile.json": "315aa99c18d4fff525979cb0943c612fbb286e4a711de56f5912ea6f546a2763",
+    "privabac_poc/profiles/facebook_demo_profile.json": "fb78c32631ae02ac0ae5cbd6f40566d74620e81a3b0958ff307a0a24cebae38c",
+    "privabac_poc/snark/Cargo.lock": "1be9cf3fba172db77f047f8770c3ec00c3c29bf5062d469c7dcaa7640ec7e99f",
+    "privabac_poc/snark/crates/privabac-circuits/src/fixtures.rs": "71aaf00b5a9863c1f1d4792714aadebeb1311c7cb9b7c54bb10315128589b1a6",
+    "privabac_poc/snark/crates/privabac-circuits/src/grant_circuit.rs": "0539abb2ed130858042b075cdf040b2131d176dd863d8536a70ec32c74a34dc1",
+    "privabac_poc/snark/crates/privabac-circuits/src/hash.rs": "631cca645dea782890d9382af25e2becbf6499e7b10e3078936fb5e87a7d5454",
+    "privabac_poc/snark/crates/privabac-circuits/src/lib.rs": "8243ebdcf82e9524f819ddeab844b3e0a67fceed5643c3ba2808764e644bba43",
+    "privabac_poc/snark/crates/privabac-circuits/src/match_circuit.rs": "da1dc56a7872b1e1fb2c31c5809f9bd1a0f22c1b54c17ff635b56f55b520b507",
+    "privabac_poc/snark/crates/privabac-circuits/src/merkle.rs": "47d4f8e88d4e29c18851a0aae1e1a6ef3a3f71db589dde80fd2c6a207b16ce8b",
+    "privabac_poc/snark/crates/privabac-circuits/src/release_circuit.rs": "1b5df73696858221cff70c53373fc00388ff7c58e29b2af8bde6257345c9bc57",
+    "privabac_poc/snark/crates/privabac-circuits/src/types.rs": "015062c1626820734d34c03d92a89a7f716ae0a0362af2558d1c880e8d206d10",
+    "privabac_poc/snark/crates/privabac-circuits/src/use_circuit.rs": "30ada8e130e1b7879e5ea15173f1061f45f775710d817312bc970c1fd7fa31a8",
+    "privabac_poc/snark/crates/privabac-snark-cli/src/main.rs": "2e2ee7ea96f703cba8832945a633480cc3c81fe780ce75aae65cc94c96f88610",
+    "privabac_poc/tools/run_rust_suite.py": "8ddac1741040aac09c2a78e77717109f505f78d1021f139260a2c4719337d8f6",
+    "revision/verify_run.py": "7a82108c96b0168fe114b15188ac80273960a3c0df34b95faff5d798ebbc7c40"
+  },
+  "command": [
+    "$HOME/Downloads/_privabac_repo/r1-bench/privabac_poc/.venv/bin/python",
+    "$HOME/Downloads/_privabac_repo/r1-bench/privabac_poc/privabac_poc/bench_harness/__main__.py",
+    "--workload",
+    "$HOME/Downloads/_privabac_repo/r1-bench/privabac_poc/privabac_poc/bench_harness/configs/workloads/aa_income.json",
+    "--all",
+    "--iterations",
+    "20",
+    "--warmup",
+    "1",
+    "--label",
+    "r1_final_20261209",
+    "--out",
+    "$HOME/Downloads/_privabac_repo/r1-bench/revision/runs/r1_final_20261209"
+  ],
+  "config": {
+    "comparisons": [
+      {
+        "a": "privabac_control",
+        "a_phase": "local_match",
+        "b": "managed_abac",
+        "b_phase": "policy_evaluation",
+        "name": "match_vs_managed_abac",
+        "note": "Python control-path predicate evaluation vs plaintext PDP evaluation. This is NOT a zero-knowledge comparison: neither side proves anything. The Groth16 C_match cost is reported separately in the Rust suite and must not be read into this row."
+      },
+      {
+        "a": "privabac_control",
+        "a_phase": "onboard_fixture_parse_commit_encrypt",
+        "b": "fixture_commit_only",
+        "b_phase": "extract_and_commit",
+        "name": "onboarding_vs_fixture_commit",
+        "note": "PrivABAC onboarding includes fixture checks, commitments and encryption; fixture_commit_only is a schema/commit lower bound, not a zkTLS baseline."
+      }
+    ],
+    "designs": {
+      "consent_log": {
+        "adapter": "consent_log",
+        "description": "Signed append-only consent log with Ed25519; terms visible to the log operator; no ZK or threshold release."
+      },
+      "fixture_commit_only": {
+        "adapter": "fixture_commit_only",
+        "description": "Fixture schema check plus field commitment only; zero cryptography. NOT a zkTLS/TLSNotary baseline; do not cite in the paper."
+      },
+      "managed_abac": {
+        "adapter": "managed_abac",
+        "description": "Centralized plaintext ABAC policy decision point; no provenance, ZK, buyer binding or on-chain state."
+      },
+      "privabac_control": {
+        "adapter": "privabac_control",
+        "committee_n": 4,
+        "committee_t": 3,
+        "description": "PrivABAC fixture-backed control path: TLSNotary fixture, local ABAC, buyer authorization, threshold release; excludes Groth16 proving.",
+        "mode": "raw-field"
+      },
+      "privabac_vertical": {
+        "adapter": "privabac_vertical",
+        "committee_n": 4,
+        "committee_t": 3,
+        "description": "PrivABAC controlled AA/FIP vertical slice: RS256 OIDC, fixture TLSNotary, metered registry, local-thread committee; excludes Groth16 proving."
+      }
+    },
+    "schema": "privabac.bench.designs.v1"
+  },
+  "created_utc": "2026-12-09T05:43:27.810086+00:00",
+  "designs": [
+    "consent_log",
+    "fixture_commit_only",
+    "managed_abac",
+    "privabac_control",
+    "privabac_vertical"
+  ],
+  "environment": {
+    "available_memory_bytes_at_start": 3568549888,
+    "cargo_path": "$HOME/.cargo/bin/cargo",
+    "cargo_version": "cargo 1.97.1 (c980f4866 2026-06-30)",
+    "circom_path": null,
+    "circom_version": null,
+    "cpu_count": 10,
+    "cpu_percent_at_start": 0.0,
+    "cwd": "$HOME/Downloads/_privabac_repo/r1-bench/privabac_poc",
+    "docker_path": "/usr/local/bin/docker",
+    "docker_version": "Docker version 29.1.2, build 890dcca",
+    "load_average": [
+      2.56640625,
+      3.6005859375,
+      4.1494140625
+    ],
+    "machine": "arm64",
+    "node_path": "/opt/homebrew/bin/node",
+    "node_version": "v25.4.0",
+    "npm_path": "/opt/homebrew/bin/npm",
+    "npm_version": "11.7.0",
+    "pip_freeze": "cffi==2.1.1\ncryptography==50.0.2\niniconfig==2.3.1\nnumpy==2.5.5\npackaging==26.4\npluggy==1.7.0\npsutil==7.2.2\npycparser==3.12\nPygments==2.21.0\npytest==9.2.0\nscipy==1.18.1",
+    "platform": "macOS-26.5.2-arm64-arm-64bit",
+    "processor": "arm",
+    "python": "3.12.16 (main, Oct 25 2026, 18:24:37) [Clang 21.0.0 (clang-2100.3.34.2)]",
+    "python_executable": "$HOME/Downloads/_privabac_repo/r1-bench/privabac_poc/.venv/bin/python",
+    "python_packages": {
+      "cryptography": "50.0.2",
+      "psutil": "7.2.2",
+      "pytest": "9.2.0",
+      "scipy": "1.18.1"
+    },
+    "release": "25.5.0",
+    "rustc_path": "$HOME/.cargo/bin/rustc",
+    "rustc_version": "rustc 1.97.1 (8bab26f4f 2026-07-14)",
+    "snarkjs_path": null,
+    "snarkjs_version": null,
+    "solc_path": null,
+    "solc_version": null,
+    "system": "Darwin",
+    "total_memory_bytes": 17179869184
+  },
+  "git": {
+    "branch": "revision/r1-bench",
+    "commit": "68c949d20bfd0f1c464b533036db9c7adce0aa25",
+    "dirty": false,
+    "short_commit": "68c949d20bfd",
+    "status_porcelain": []
+  },
+  "iterations": 20,
+  "run_id": "r1_final_20261209",
+  "schema": "privabac.bench.manifest.v1",
+  "seed": 20261130,
+  "warmup": 1,
+  "workload": {
+    "committee": {
+      "n": 4,
+      "t": 3
+    },
+    "description": "Controlled AA/FIP income predicate over a fixture TLSNotary statement.",
+    "fixture": "fixtures/aa_income_tlsnotary_presentation.json",
+    "mode": "raw-field",
+    "name": "aa_income",
+    "predicate": {
+      "field": "statement.monthly_income",
+      "threshold": 100000,
+      "type": "numeric_gt"
+    },
+    "profile": "profiles/aa_income_demo_profile.json",
+    "record": {
+      "environment": {
+        "jurisdiction": "IN",
+        "purpose": "credit-underwriting"
+      },
+      "object": {
+        "statement.bank_name": "Demo Bank",
+        "statement.cashflow_volatility": 0.18,
+        "statement.monthly_income": 185000
+      },
+      "subject": {
+        "account_age_days": 900,
+        "accreditation": "retail"
+      }
+    },
+    "selected_fields": [
+      "statement.bank_name"
+    ]
+  }
+}

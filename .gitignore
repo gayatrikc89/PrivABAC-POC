@@ -1,0 +1,16 @@
+target/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+benchmark/rerun/
+privabac_poc/artifacts/
+benchmark/matrices/*.r1cs
+benchmark/matrices/*.wtns
+build/
+*.egg-info/
+dist/
+*.egg
+/results/
+.DS_Store
+Thumbs.db

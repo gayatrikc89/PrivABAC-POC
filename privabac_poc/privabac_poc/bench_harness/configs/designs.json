@@ -1,0 +1,48 @@
+{
+  "schema": "privabac.bench.designs.v1",
+  "designs": {
+    "privabac_control": {
+      "adapter": "privabac_control",
+      "mode": "raw-field",
+      "committee_n": 4,
+      "committee_t": 3,
+      "description": "PrivABAC fixture-backed control path: TLSNotary fixture, local ABAC, buyer authorization, threshold release; excludes Groth16 proving."
+    },
+    "privabac_vertical": {
+      "adapter": "privabac_vertical",
+      "committee_n": 4,
+      "committee_t": 3,
+      "description": "PrivABAC controlled AA/FIP vertical slice: RS256 OIDC, fixture TLSNotary, metered registry, local-thread committee; excludes Groth16 proving."
+    },
+    "managed_abac": {
+      "adapter": "managed_abac",
+      "description": "Centralized plaintext ABAC policy decision point; no provenance, ZK, buyer binding or on-chain state."
+    },
+    "consent_log": {
+      "adapter": "consent_log",
+      "description": "Signed append-only consent log with Ed25519; terms visible to the log operator; no ZK or threshold release."
+    },
+    "fixture_commit_only": {
+      "adapter": "fixture_commit_only",
+      "description": "Fixture schema check plus field commitment only; zero cryptography. NOT a zkTLS/TLSNotary baseline; do not cite in the paper."
+    }
+  },
+  "comparisons": [
+    {
+      "name": "match_vs_managed_abac",
+      "a": "privabac_control",
+      "a_phase": "local_match",
+      "b": "managed_abac",
+      "b_phase": "policy_evaluation",
+      "note": "Python control-path predicate evaluation vs plaintext PDP evaluation. This is NOT a zero-knowledge comparison: neither side proves anything. The Groth16 C_match cost is reported separately in the Rust suite and must not be read into this row."
+    },
+    {
+      "name": "onboarding_vs_fixture_commit",
+      "a": "privabac_control",
+      "a_phase": "onboard_fixture_parse_commit_encrypt",
+      "b": "fixture_commit_only",
+      "b_phase": "extract_and_commit",
+      "note": "PrivABAC onboarding includes fixture checks, commitments and encryption; fixture_commit_only is a schema/commit lower bound, not a zkTLS baseline."
+    }
+  ]
+}

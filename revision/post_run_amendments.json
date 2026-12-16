@@ -1,0 +1,30 @@
+{
+  "description": "Files changed after the reported run r1_final_20261209. The reported timings were produced with the recorded (pre-amendment) versions. Re-run the harness to regenerate timings for the amended code.",
+  "files": {
+    "privabac_poc/privabac_poc/crypto.py": {
+      "recorded_sha256": "f50862c33b1c5859db60256cc8bdcb56ef89cb01c754c8f535f48f9d4e92ce37",
+      "amended_sha256": "eeaf731c83e4702a40f8fd3b1de6e9c098bf1aab35c5f535882c22fefeb375c7",
+      "reason": "Share verification now binds each DLEQ proof to the published verification key of the node index, rejects duplicate indices, and reports a reason for each rejected share. Timing path unchanged apart from one dictionary lookup per share."
+    },
+    "privabac_poc/privabac_poc/networked.py": {
+      "recorded_sha256": "a3c3a262a89281a9872c2cad4300a5c16b5a08fd195792c30a99349de6b17356",
+      "amended_sha256": "150ddf8c3cd7d519978235a8d0521f78215f5abd7da75514c019ad8181afc995",
+      "reason": "Records per-node status (ok or offline) in addition to the dropped count. No change to the share computation."
+    },
+    "privabac_poc/privabac_poc/protocol.py": {
+      "recorded_sha256": "38dbaa7ee68fe235f26d112faf325f856dfa7cee688b48d389a60552ca450d6b",
+      "amended_sha256": "e1f20d63576014b0155c3a56fecfb83f5397be861bd1bae973bbfd4aff16e3f7",
+      "reason": "Passes the committee verification keys to threshold_decrypt."
+    },
+    "privabac_poc/privabac_poc/vertical_slice.py": {
+      "recorded_sha256": "7cfd759e004342f1d49266d1c582be7560d3049e9ea5919b9dc323fadb12bd0c",
+      "amended_sha256": "81e72481252ffefd3a1e58a5dadd5b51bf2b1b49db9156d10467b18287f02985",
+      "reason": "Passes the committee verification keys to threshold_decrypt."
+    },
+    "revision/verify_run.py": {
+      "recorded_sha256": "7a82108c96b0168fe114b15188ac80273960a3c0df34b95faff5d798ebbc7c40",
+      "amended_sha256": "9644f4f21c4f350757ae4b1047dc94a050f0661608033ec5b6116de8e641b97d",
+      "reason": "Accepts files declared in post_run_amendments.json; every other hash difference still fails."
+    }
+  }
+}

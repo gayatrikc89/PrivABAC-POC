@@ -1,0 +1,37 @@
+{
+  "designs": {
+    "consent_log": {
+      "adapter": "consent_log",
+      "description": "Signed append-only consent log with Ed25519; terms visible to the log operator; no ZK or threshold release."
+    },
+    "fixture_commit_only": {
+      "adapter": "fixture_commit_only",
+      "description": "Fixture schema check plus field commitment only; zero cryptography. NOT a zkTLS/TLSNotary baseline; do not cite in the paper."
+    },
+    "managed_abac": {
+      "adapter": "managed_abac",
+      "description": "Centralized plaintext ABAC policy decision point; no provenance, ZK, buyer binding or on-chain state."
+    },
+    "privabac_control": {
+      "adapter": "privabac_control",
+      "committee_n": 4,
+      "committee_t": 3,
+      "description": "PrivABAC fixture-backed control path: TLSNotary fixture, local ABAC, buyer authorization, threshold release; excludes Groth16 proving.",
+      "mode": "raw-field"
+    },
+    "privabac_vertical": {
+      "adapter": "privabac_vertical",
+      "committee_n": 4,
+      "committee_t": 3,
+      "description": "PrivABAC controlled AA/FIP vertical slice: RS256 OIDC, fixture TLSNotary, metered registry, local-thread committee; excludes Groth16 proving."
+    }
+  },
+  "selected": [
+    "consent_log",
+    "fixture_commit_only",
+    "managed_abac",
+    "privabac_control",
+    "privabac_vertical"
+  ],
+  "workload": "privabac_poc/privabac_poc/bench_harness/configs/workloads/aa_income.json"
+}

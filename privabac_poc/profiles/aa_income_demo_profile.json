@@ -1,0 +1,22 @@
+{
+  "profile_id": "aa-bank-demo-v1",
+  "platform_name": "AA/FIP bank-statement demo profile",
+  "oidc_issuer": "https://aa.example.invalid",
+  "oidc_audience": "privabac-aa-demo",
+  "tls_server_name": "fip.example.invalid",
+  "account_binding_path": "account.fi_account_ref",
+  "request_url_prefixes": [
+    "https://fip.example.invalid/aa/demo/statement"
+  ],
+  "allowed_reveal_paths": [
+    "account.fi_account_ref",
+    "statement.monthly_income",
+    "statement.cashflow_volatility",
+    "statement.bank_name"
+  ],
+  "accepted_notary_fingerprints": [
+    "fixture-notary-key-sha256:aa01"
+  ],
+  "max_snapshot_age_seconds": 2592000,
+  "require_mpc_tls": true
+}

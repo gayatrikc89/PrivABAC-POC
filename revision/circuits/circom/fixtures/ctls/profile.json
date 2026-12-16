@@ -1,0 +1,21 @@
+{
+  "response": "{\"account\":\"acct_0123456789abcdef\",\"name\":\"Alice\",\"city\":\"Bengaluru\",\"score\":\"42\",\"tier\":\"gold\"}",
+  "offsets": {
+    "acctStart": 12,
+    "acctLen": 21,
+    "field0Start": 43,
+    "field0Len": 5,
+    "field1Start": 58,
+    "field1Len": 9,
+    "field2Start": 78,
+    "field2Len": 2,
+    "field3Start": 90,
+    "field3Len": 4
+  },
+  "expected": {
+    "acm": "18085039056788499272583385530919828684167921632396291773561800386787486174470",
+    "note": "acm must equal Cacct acm because salt/domain are shared"
+  },
+  "notary_signature_verified": true,
+  "note": "prototype notary key; not a production key or ceremony"
+}

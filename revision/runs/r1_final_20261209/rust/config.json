@@ -1,0 +1,5 @@
+{
+  "iters": 20,
+  "raw": "revision/runs/r1_final_20261209/rust/rust_raw.json",
+  "suite": "rust_groth16"
+}

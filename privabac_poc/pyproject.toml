@@ -1,0 +1,20 @@
+[project]
+name = "privabac-tlsnotary-poc"
+version = "0.1.0"
+description = "Prototype harness for PrivABAC using TLSNotary-style web-data presentations"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["cryptography>=42.0", "scipy>=1.11", "psutil>=5.9"]
+
+[project.optional-dependencies]
+evaluation = ["matplotlib>=3.8", "pytest>=8.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.setuptools.packages.find]
+include = ["privabac_poc*"]
+
+[tool.setuptools.package-data]
+"privabac_poc.bench_harness" = ["configs/*.json", "configs/workloads/*.json"]

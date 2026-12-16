@@ -1,0 +1,1037 @@
+{
+  "checks": [
+    {
+      "check": "git_clean",
+      "dirty": false,
+      "ok": true
+    },
+    {
+      "check": "artifact_hashes_present",
+      "count": 43,
+      "ok": true
+    },
+    {
+      "check": "artifact:privabac_poc/privabac_poc/bench.py",
+      "ok": true
+    },
+    {
+      "check": "artifact:privabac_poc/privabac_poc/bench_circuits.py",
+      "ok": true
+    },
+    {
+      "check": "artifact:privabac_poc/privabac_poc/bench_harness/__init__.py",
+      "ok": true
+    },
+    {
+      "check": "artifact:privabac_poc/privabac_poc/bench_harness/__main__.py",
+      "ok": true
+    },
+    {
+      "check": "artifact:privabac_poc/privabac_poc/bench_harness/adapters/__init__.py",
+      "ok": true
+    },
+    {
+      "check": "artifact:privabac_poc/privabac_poc/bench_harness/adapters/consent_log.py",
+      "ok": true
+    },
+    {
+      "check": "artifact:privabac_poc/privabac_poc/bench_harness/adapters/managed_abac.py",
+      "ok": true
+    },
+    {
+      "check": "artifact:privabac_poc/privabac_poc/bench_harness/adapters/privabac.py",
+      "ok": true
+    },
+    {
+      "check": "artifact:privabac_poc/privabac_poc/bench_harness/adapters/zktls_only.py",
+      "ok": true
+    },
+    {
+      "check": "artifact:privabac_poc/privabac_poc/bench_harness/configs/designs.json",
+      "ok": true
+    },
+    {
+      "check": "artifact:privabac_poc/privabac_poc/bench_harness/configs/workloads/aa_income.json",
+      "ok": true
+    },
+    {
+      "check": "artifact:privabac_poc/privabac_poc/bench_harness/configs/workloads/facebook_profile.json",
+      "ok": true
+    },
+    {
+      "check": "artifact:privabac_poc/privabac_poc/bench_harness/manifest.py",
+      "ok": true
+    },
+    {
+      "check": "artifact:privabac_poc/privabac_poc/bench_harness/models.py",
+      "ok": true
+    },
+    {
+      "check": "artifact:privabac_poc/privabac_poc/bench_harness/report.py",
+      "ok": true
+    },
+    {
+      "check": "artifact:privabac_poc/privabac_poc/bench_harness/runner.py",
+      "ok": true
+    },
+    {
+      "check": "artifact:privabac_poc/privabac_poc/bench_harness/stats.py",
+      "ok": true
+    },
+    {
+      "check": "artifact:privabac_poc/privabac_poc/circuits.py",
+      "ok": true
+    },
+    {
+      "check": "artifact:privabac_poc/privabac_poc/crypto.py",
+      "ok": true
+    },
+    {
+      "check": "artifact:privabac_poc/privabac_poc/demo.py",
+      "ok": true
+    },
+    {
+      "check": "artifact:privabac_poc/privabac_poc/ledger.py",
+      "ok": true
+    },
+    {
+      "check": "artifact:privabac_poc/privabac_poc/networked.py",
+      "ok": true
+    },
+    {
+      "check": "artifact:privabac_poc/privabac_poc/oidc_fixture.py",
+      "ok": true
+    },
+    {
+      "check": "artifact:privabac_poc/privabac_poc/profile.py",
+      "ok": true
+    },
+    {
+      "check": "artifact:privabac_poc/privabac_poc/protocol.py",
+      "ok": true
+    },
+    {
+      "check": "artifact:privabac_poc/privabac_poc/snark_profile.py",
+      "ok": true
+    },
+    {
+      "check": "artifact:privabac_poc/privabac_poc/tlsnotary_adapter.py",
+      "ok": true
+    },
+    {
+      "check": "artifact:privabac_poc/privabac_poc/vertical_slice.py",
+      "ok": true
+    },
+    {
+      "check": "artifact:privabac_poc/profiles/aa_income_demo_profile.json",
+      "ok": true
+    },
+    {
+      "check": "artifact:privabac_poc/profiles/facebook_demo_profile.json",
+      "ok": true
+    },
+    {
+      "check": "artifact:privabac_poc/snark/Cargo.lock",
+      "ok": true
+    },
+    {
+      "check": "artifact:privabac_poc/snark/crates/privabac-circuits/src/fixtures.rs",
+      "ok": true
+    },
+    {
+      "check": "artifact:privabac_poc/snark/crates/privabac-circuits/src/grant_circuit.rs",
+      "ok": true
+    },
+    {
+      "check": "artifact:privabac_poc/snark/crates/privabac-circuits/src/hash.rs",
+      "ok": true
+    },
+    {
+      "check": "artifact:privabac_poc/snark/crates/privabac-circuits/src/lib.rs",
+      "ok": true
+    },
+    {
+      "check": "artifact:privabac_poc/snark/crates/privabac-circuits/src/match_circuit.rs",
+      "ok": true
+    },
+    {
+      "check": "artifact:privabac_poc/snark/crates/privabac-circuits/src/merkle.rs",
+      "ok": true
+    },
+    {
+      "check": "artifact:privabac_poc/snark/crates/privabac-circuits/src/release_circuit.rs",
+      "ok": true
+    },
+    {
+      "check": "artifact:privabac_poc/snark/crates/privabac-circuits/src/types.rs",
+      "ok": true
+    },
+    {
+      "check": "artifact:privabac_poc/snark/crates/privabac-circuits/src/use_circuit.rs",
+      "ok": true
+    },
+    {
+      "check": "artifact:privabac_poc/snark/crates/privabac-snark-cli/src/main.rs",
+      "ok": true
+    },
+    {
+      "check": "artifact:privabac_poc/tools/run_rust_suite.py",
+      "ok": true
+    },
+    {
+      "check": "artifact:revision/verify_run.py",
+      "ok": true
+    },
+    {
+      "check": "consent_log:sample_count",
+      "ok": true,
+      "value": 20
+    },
+    {
+      "check": "consent_log:all_ok",
+      "failed": 0,
+      "ok": true
+    },
+    {
+      "check": "consent_log:summary_n",
+      "ok": true,
+      "value": 20
+    },
+    {
+      "actual": 4.0,
+      "check": "consent_log:metrics:log_entries:mean",
+      "expected": 4.0,
+      "ok": true
+    },
+    {
+      "actual": 0.0,
+      "check": "consent_log:metrics:log_entries:sd",
+      "expected": 0.0,
+      "ok": true
+    },
+    {
+      "actual": 4.0,
+      "check": "consent_log:metrics:log_entries:median",
+      "expected": 4.0,
+      "ok": true
+    },
+    {
+      "actual": 4.0,
+      "check": "consent_log:metrics:log_entries:p95",
+      "expected": 4.0,
+      "ok": true
+    },
+    {
+      "actual": 4.0,
+      "check": "consent_log:metrics:log_entries:p99",
+      "expected": 4.0,
+      "ok": true
+    },
+    {
+      "actual": 4.0,
+      "check": "consent_log:metrics:log_entries:min",
+      "expected": 4.0,
+      "ok": true
+    },
+    {
+      "actual": 4.0,
+      "check": "consent_log:metrics:log_entries:max",
+      "expected": 4.0,
+      "ok": true
+    },
+    {
+      "actual": 64.0,
+      "check": "consent_log:metrics:signature_bytes:mean",
+      "expected": 64.0,
+      "ok": true
+    },
+    {
+      "actual": 0.0,
+      "check": "consent_log:metrics:signature_bytes:sd",
+      "expected": 0.0,
+      "ok": true
+    },
+    {
+      "actual": 64.0,
+      "check": "consent_log:metrics:signature_bytes:median",
+      "expected": 64.0,
+      "ok": true
+    },
+    {
+      "actual": 64.0,
+      "check": "consent_log:metrics:signature_bytes:p95",
+      "expected": 64.0,
+      "ok": true
+    },
+    {
+      "actual": 64.0,
+      "check": "consent_log:metrics:signature_bytes:p99",
+      "expected": 64.0,
+      "ok": true
+    },
+    {
+      "actual": 64.0,
+      "check": "consent_log:metrics:signature_bytes:min",
+      "expected": 64.0,
+      "ok": true
+    },
+    {
+      "actual": 64.0,
+      "check": "consent_log:metrics:signature_bytes:max",
+      "expected": 64.0,
+      "ok": true
+    },
+    {
+      "actual": 5.0,
+      "check": "consent_log:metrics:signature_verifications:mean",
+      "expected": 5.0,
+      "ok": true
+    },
+    {
+      "actual": 0.0,
+      "check": "consent_log:metrics:signature_verifications:sd",
+      "expected": 0.0,
+      "ok": true
+    },
+    {
+      "actual": 5.0,
+      "check": "consent_log:metrics:signature_verifications:median",
+      "expected": 5.0,
+      "ok": true
+    },
+    {
+      "actual": 5.0,
+      "check": "consent_log:metrics:signature_verifications:p95",
+      "expected": 5.0,
+      "ok": true
+    },
+    {
+      "actual": 5.0,
+      "check": "consent_log:metrics:signature_verifications:p99",
+      "expected": 5.0,
+      "ok": true
+    },
+    {
+      "actual": 5.0,
+      "check": "consent_log:metrics:signature_verifications:min",
+      "expected": 5.0,
+      "ok": true
+    },
+    {
+      "actual": 5.0,
+      "check": "consent_log:metrics:signature_verifications:max",
+      "expected": 5.0,
+      "ok": true
+    },
+    {
+      "actual": 1768.0,
+      "check": "consent_log:metrics:state_bytes:mean",
+      "expected": 1768.0,
+      "ok": true
+    },
+    {
+      "actual": 0.0,
+      "check": "consent_log:metrics:state_bytes:sd",
+      "expected": 0.0,
+      "ok": true
+    },
+    {
+      "actual": 1768.0,
+      "check": "consent_log:metrics:state_bytes:median",
+      "expected": 1768.0,
+      "ok": true
+    },
+    {
+      "actual": 1768.0,
+      "check": "consent_log:metrics:state_bytes:p95",
+      "expected": 1768.0,
+      "ok": true
+    },
+    {
+      "actual": 1768.0,
+      "check": "consent_log:metrics:state_bytes:p99",
+      "expected": 1768.0,
+      "ok": true
+    },
+    {
+      "actual": 1768.0,
+      "check": "consent_log:metrics:state_bytes:min",
+      "expected": 1768.0,
+      "ok": true
+    },
+    {
+      "actual": 1768.0,
+      "check": "consent_log:metrics:state_bytes:max",
+      "expected": 1768.0,
+      "ok": true
+    },
+    {
+      "check": "fixture_commit_only:sample_count",
+      "ok": true,
+      "value": 20
+    },
+    {
+      "check": "fixture_commit_only:all_ok",
+      "failed": 0,
+      "ok": true
+    },
+    {
+      "check": "fixture_commit_only:summary_n",
+      "ok": true,
+      "value": 20
+    },
+    {
+      "actual": 1.0,
+      "check": "fixture_commit_only:metrics:fields:mean",
+      "expected": 1.0,
+      "ok": true
+    },
+    {
+      "actual": 0.0,
+      "check": "fixture_commit_only:metrics:fields:sd",
+      "expected": 0.0,
+      "ok": true
+    },
+    {
+      "actual": 1.0,
+      "check": "fixture_commit_only:metrics:fields:median",
+      "expected": 1.0,
+      "ok": true
+    },
+    {
+      "actual": 1.0,
+      "check": "fixture_commit_only:metrics:fields:p95",
+      "expected": 1.0,
+      "ok": true
+    },
+    {
+      "actual": 1.0,
+      "check": "fixture_commit_only:metrics:fields:p99",
+      "expected": 1.0,
+      "ok": true
+    },
+    {
+      "actual": 1.0,
+      "check": "fixture_commit_only:metrics:fields:min",
+      "expected": 1.0,
+      "ok": true
+    },
+    {
+      "actual": 1.0,
+      "check": "fixture_commit_only:metrics:fields:max",
+      "expected": 1.0,
+      "ok": true
+    },
+    {
+      "actual": 918.0,
+      "check": "fixture_commit_only:metrics:statement_bytes:mean",
+      "expected": 918.0,
+      "ok": true
+    },
+    {
+      "actual": 0.0,
+      "check": "fixture_commit_only:metrics:statement_bytes:sd",
+      "expected": 0.0,
+      "ok": true
+    },
+    {
+      "actual": 918.0,
+      "check": "fixture_commit_only:metrics:statement_bytes:median",
+      "expected": 918.0,
+      "ok": true
+    },
+    {
+      "actual": 918.0,
+      "check": "fixture_commit_only:metrics:statement_bytes:p95",
+      "expected": 918.0,
+      "ok": true
+    },
+    {
+      "actual": 918.0,
+      "check": "fixture_commit_only:metrics:statement_bytes:p99",
+      "expected": 918.0,
+      "ok": true
+    },
+    {
+      "actual": 918.0,
+      "check": "fixture_commit_only:metrics:statement_bytes:min",
+      "expected": 918.0,
+      "ok": true
+    },
+    {
+      "actual": 918.0,
+      "check": "fixture_commit_only:metrics:statement_bytes:max",
+      "expected": 918.0,
+      "ok": true
+    },
+    {
+      "check": "managed_abac:sample_count",
+      "ok": true,
+      "value": 20
+    },
+    {
+      "check": "managed_abac:all_ok",
+      "failed": 0,
+      "ok": true
+    },
+    {
+      "check": "managed_abac:summary_n",
+      "ok": true,
+      "value": 20
+    },
+    {
+      "actual": 3.0,
+      "check": "managed_abac:metrics:fields:mean",
+      "expected": 3.0,
+      "ok": true
+    },
+    {
+      "actual": 0.0,
+      "check": "managed_abac:metrics:fields:sd",
+      "expected": 0.0,
+      "ok": true
+    },
+    {
+      "actual": 3.0,
+      "check": "managed_abac:metrics:fields:median",
+      "expected": 3.0,
+      "ok": true
+    },
+    {
+      "actual": 3.0,
+      "check": "managed_abac:metrics:fields:p95",
+      "expected": 3.0,
+      "ok": true
+    },
+    {
+      "actual": 3.0,
+      "check": "managed_abac:metrics:fields:p99",
+      "expected": 3.0,
+      "ok": true
+    },
+    {
+      "actual": 3.0,
+      "check": "managed_abac:metrics:fields:min",
+      "expected": 3.0,
+      "ok": true
+    },
+    {
+      "actual": 3.0,
+      "check": "managed_abac:metrics:fields:max",
+      "expected": 3.0,
+      "ok": true
+    },
+    {
+      "actual": 1.0,
+      "check": "managed_abac:metrics:predicates_evaluated:mean",
+      "expected": 1.0,
+      "ok": true
+    },
+    {
+      "actual": 0.0,
+      "check": "managed_abac:metrics:predicates_evaluated:sd",
+      "expected": 0.0,
+      "ok": true
+    },
+    {
+      "actual": 1.0,
+      "check": "managed_abac:metrics:predicates_evaluated:median",
+      "expected": 1.0,
+      "ok": true
+    },
+    {
+      "actual": 1.0,
+      "check": "managed_abac:metrics:predicates_evaluated:p95",
+      "expected": 1.0,
+      "ok": true
+    },
+    {
+      "actual": 1.0,
+      "check": "managed_abac:metrics:predicates_evaluated:p99",
+      "expected": 1.0,
+      "ok": true
+    },
+    {
+      "actual": 1.0,
+      "check": "managed_abac:metrics:predicates_evaluated:min",
+      "expected": 1.0,
+      "ok": true
+    },
+    {
+      "actual": 1.0,
+      "check": "managed_abac:metrics:predicates_evaluated:max",
+      "expected": 1.0,
+      "ok": true
+    },
+    {
+      "check": "privabac_control:sample_count",
+      "ok": true,
+      "value": 20
+    },
+    {
+      "check": "privabac_control:all_ok",
+      "failed": 0,
+      "ok": true
+    },
+    {
+      "check": "privabac_control:summary_n",
+      "ok": true,
+      "value": 20
+    },
+    {
+      "actual": 4.0,
+      "check": "privabac_control:metrics:committee_n:mean",
+      "expected": 4.0,
+      "ok": true
+    },
+    {
+      "actual": 0.0,
+      "check": "privabac_control:metrics:committee_n:sd",
+      "expected": 0.0,
+      "ok": true
+    },
+    {
+      "actual": 4.0,
+      "check": "privabac_control:metrics:committee_n:median",
+      "expected": 4.0,
+      "ok": true
+    },
+    {
+      "actual": 4.0,
+      "check": "privabac_control:metrics:committee_n:p95",
+      "expected": 4.0,
+      "ok": true
+    },
+    {
+      "actual": 4.0,
+      "check": "privabac_control:metrics:committee_n:p99",
+      "expected": 4.0,
+      "ok": true
+    },
+    {
+      "actual": 4.0,
+      "check": "privabac_control:metrics:committee_n:min",
+      "expected": 4.0,
+      "ok": true
+    },
+    {
+      "actual": 4.0,
+      "check": "privabac_control:metrics:committee_n:max",
+      "expected": 4.0,
+      "ok": true
+    },
+    {
+      "actual": 3.0,
+      "check": "privabac_control:metrics:committee_t:mean",
+      "expected": 3.0,
+      "ok": true
+    },
+    {
+      "actual": 0.0,
+      "check": "privabac_control:metrics:committee_t:sd",
+      "expected": 0.0,
+      "ok": true
+    },
+    {
+      "actual": 3.0,
+      "check": "privabac_control:metrics:committee_t:median",
+      "expected": 3.0,
+      "ok": true
+    },
+    {
+      "actual": 3.0,
+      "check": "privabac_control:metrics:committee_t:p95",
+      "expected": 3.0,
+      "ok": true
+    },
+    {
+      "actual": 3.0,
+      "check": "privabac_control:metrics:committee_t:p99",
+      "expected": 3.0,
+      "ok": true
+    },
+    {
+      "actual": 3.0,
+      "check": "privabac_control:metrics:committee_t:min",
+      "expected": 3.0,
+      "ok": true
+    },
+    {
+      "actual": 3.0,
+      "check": "privabac_control:metrics:committee_t:max",
+      "expected": 3.0,
+      "ok": true
+    },
+    {
+      "actual": 1.0,
+      "check": "privabac_control:metrics:released_field_count:mean",
+      "expected": 1.0,
+      "ok": true
+    },
+    {
+      "actual": 0.0,
+      "check": "privabac_control:metrics:released_field_count:sd",
+      "expected": 0.0,
+      "ok": true
+    },
+    {
+      "actual": 1.0,
+      "check": "privabac_control:metrics:released_field_count:median",
+      "expected": 1.0,
+      "ok": true
+    },
+    {
+      "actual": 1.0,
+      "check": "privabac_control:metrics:released_field_count:p95",
+      "expected": 1.0,
+      "ok": true
+    },
+    {
+      "actual": 1.0,
+      "check": "privabac_control:metrics:released_field_count:p99",
+      "expected": 1.0,
+      "ok": true
+    },
+    {
+      "actual": 1.0,
+      "check": "privabac_control:metrics:released_field_count:min",
+      "expected": 1.0,
+      "ok": true
+    },
+    {
+      "actual": 1.0,
+      "check": "privabac_control:metrics:released_field_count:max",
+      "expected": 1.0,
+      "ok": true
+    },
+    {
+      "check": "privabac_vertical:sample_count",
+      "ok": true,
+      "value": 20
+    },
+    {
+      "check": "privabac_vertical:all_ok",
+      "failed": 0,
+      "ok": true
+    },
+    {
+      "check": "privabac_vertical:summary_n",
+      "ok": true,
+      "value": 20
+    },
+    {
+      "actual": 4.0,
+      "check": "privabac_vertical:metrics:committee_n:mean",
+      "expected": 4.0,
+      "ok": true
+    },
+    {
+      "actual": 0.0,
+      "check": "privabac_vertical:metrics:committee_n:sd",
+      "expected": 0.0,
+      "ok": true
+    },
+    {
+      "actual": 4.0,
+      "check": "privabac_vertical:metrics:committee_n:median",
+      "expected": 4.0,
+      "ok": true
+    },
+    {
+      "actual": 4.0,
+      "check": "privabac_vertical:metrics:committee_n:p95",
+      "expected": 4.0,
+      "ok": true
+    },
+    {
+      "actual": 4.0,
+      "check": "privabac_vertical:metrics:committee_n:p99",
+      "expected": 4.0,
+      "ok": true
+    },
+    {
+      "actual": 4.0,
+      "check": "privabac_vertical:metrics:committee_n:min",
+      "expected": 4.0,
+      "ok": true
+    },
+    {
+      "actual": 4.0,
+      "check": "privabac_vertical:metrics:committee_n:max",
+      "expected": 4.0,
+      "ok": true
+    },
+    {
+      "actual": 3.0,
+      "check": "privabac_vertical:metrics:committee_t:mean",
+      "expected": 3.0,
+      "ok": true
+    },
+    {
+      "actual": 0.0,
+      "check": "privabac_vertical:metrics:committee_t:sd",
+      "expected": 0.0,
+      "ok": true
+    },
+    {
+      "actual": 3.0,
+      "check": "privabac_vertical:metrics:committee_t:median",
+      "expected": 3.0,
+      "ok": true
+    },
+    {
+      "actual": 3.0,
+      "check": "privabac_vertical:metrics:committee_t:p95",
+      "expected": 3.0,
+      "ok": true
+    },
+    {
+      "actual": 3.0,
+      "check": "privabac_vertical:metrics:committee_t:p99",
+      "expected": 3.0,
+      "ok": true
+    },
+    {
+      "actual": 3.0,
+      "check": "privabac_vertical:metrics:committee_t:min",
+      "expected": 3.0,
+      "ok": true
+    },
+    {
+      "actual": 3.0,
+      "check": "privabac_vertical:metrics:committee_t:max",
+      "expected": 3.0,
+      "ok": true
+    },
+    {
+      "actual": 4.0,
+      "check": "privabac_vertical:metrics:received_shares:mean",
+      "expected": 4.0,
+      "ok": true
+    },
+    {
+      "actual": 0.0,
+      "check": "privabac_vertical:metrics:received_shares:sd",
+      "expected": 0.0,
+      "ok": true
+    },
+    {
+      "actual": 4.0,
+      "check": "privabac_vertical:metrics:received_shares:median",
+      "expected": 4.0,
+      "ok": true
+    },
+    {
+      "actual": 4.0,
+      "check": "privabac_vertical:metrics:received_shares:p95",
+      "expected": 4.0,
+      "ok": true
+    },
+    {
+      "actual": 4.0,
+      "check": "privabac_vertical:metrics:received_shares:p99",
+      "expected": 4.0,
+      "ok": true
+    },
+    {
+      "actual": 4.0,
+      "check": "privabac_vertical:metrics:received_shares:min",
+      "expected": 4.0,
+      "ok": true
+    },
+    {
+      "actual": 4.0,
+      "check": "privabac_vertical:metrics:received_shares:max",
+      "expected": 4.0,
+      "ok": true
+    },
+    {
+      "actual": 2098900.0,
+      "check": "privabac_vertical:metrics:registry_gas_units:mean",
+      "expected": 2098900.0,
+      "ok": true
+    },
+    {
+      "actual": 0.0,
+      "check": "privabac_vertical:metrics:registry_gas_units:sd",
+      "expected": 0.0,
+      "ok": true
+    },
+    {
+      "actual": 2098900.0,
+      "check": "privabac_vertical:metrics:registry_gas_units:median",
+      "expected": 2098900.0,
+      "ok": true
+    },
+    {
+      "actual": 2098900.0,
+      "check": "privabac_vertical:metrics:registry_gas_units:p95",
+      "expected": 2098900.0,
+      "ok": true
+    },
+    {
+      "actual": 2098900.0,
+      "check": "privabac_vertical:metrics:registry_gas_units:p99",
+      "expected": 2098900.0,
+      "ok": true
+    },
+    {
+      "actual": 2098900.0,
+      "check": "privabac_vertical:metrics:registry_gas_units:min",
+      "expected": 2098900.0,
+      "ok": true
+    },
+    {
+      "actual": 2098900.0,
+      "check": "privabac_vertical:metrics:registry_gas_units:max",
+      "expected": 2098900.0,
+      "ok": true
+    },
+    {
+      "actual": 1960.0,
+      "check": "privabac_vertical:metrics:registry_state_bytes:mean",
+      "expected": 1960.0,
+      "ok": true
+    },
+    {
+      "actual": 0.0,
+      "check": "privabac_vertical:metrics:registry_state_bytes:sd",
+      "expected": 0.0,
+      "ok": true
+    },
+    {
+      "actual": 1960.0,
+      "check": "privabac_vertical:metrics:registry_state_bytes:median",
+      "expected": 1960.0,
+      "ok": true
+    },
+    {
+      "actual": 1960.0,
+      "check": "privabac_vertical:metrics:registry_state_bytes:p95",
+      "expected": 1960.0,
+      "ok": true
+    },
+    {
+      "actual": 1960.0,
+      "check": "privabac_vertical:metrics:registry_state_bytes:p99",
+      "expected": 1960.0,
+      "ok": true
+    },
+    {
+      "actual": 1960.0,
+      "check": "privabac_vertical:metrics:registry_state_bytes:min",
+      "expected": 1960.0,
+      "ok": true
+    },
+    {
+      "actual": 1960.0,
+      "check": "privabac_vertical:metrics:registry_state_bytes:max",
+      "expected": 1960.0,
+      "ok": true
+    },
+    {
+      "actual": 1.0,
+      "check": "privabac_vertical:metrics:released_field_count:mean",
+      "expected": 1.0,
+      "ok": true
+    },
+    {
+      "actual": 0.0,
+      "check": "privabac_vertical:metrics:released_field_count:sd",
+      "expected": 0.0,
+      "ok": true
+    },
+    {
+      "actual": 1.0,
+      "check": "privabac_vertical:metrics:released_field_count:median",
+      "expected": 1.0,
+      "ok": true
+    },
+    {
+      "actual": 1.0,
+      "check": "privabac_vertical:metrics:released_field_count:p95",
+      "expected": 1.0,
+      "ok": true
+    },
+    {
+      "actual": 1.0,
+      "check": "privabac_vertical:metrics:released_field_count:p99",
+      "expected": 1.0,
+      "ok": true
+    },
+    {
+      "actual": 1.0,
+      "check": "privabac_vertical:metrics:released_field_count:min",
+      "expected": 1.0,
+      "ok": true
+    },
+    {
+      "actual": 1.0,
+      "check": "privabac_vertical:metrics:released_field_count:max",
+      "expected": 1.0,
+      "ok": true
+    },
+    {
+      "check": "comparisons_is_object",
+      "ok": true
+    },
+    {
+      "check": "comparison:match_vs_managed_abac:finite",
+      "ok": true
+    },
+    {
+      "actual": 0.005547711911886931,
+      "check": "comparison:match_vs_managed_abac:difference_matches_means",
+      "expected": 0.005547711911886931,
+      "ok": true
+    },
+    {
+      "check": "comparison:match_vs_managed_abac:ci_ordered",
+      "high": 0.0058543540769525,
+      "low": 0.005241069746821362,
+      "ok": true
+    },
+    {
+      "check": "comparison:match_vs_managed_abac:a_n",
+      "ok": true,
+      "value": 20
+    },
+    {
+      "check": "comparison:match_vs_managed_abac:b_n",
+      "ok": true,
+      "value": 20
+    },
+    {
+      "check": "comparison:onboarding_vs_fixture_commit:finite",
+      "ok": true
+    },
+    {
+      "actual": 0.06996897443215847,
+      "check": "comparison:onboarding_vs_fixture_commit:difference_matches_means",
+      "expected": 0.06996897443215847,
+      "ok": true
+    },
+    {
+      "check": "comparison:onboarding_vs_fixture_commit:ci_ordered",
+      "high": 0.07266560850405235,
+      "low": 0.06727234036026458,
+      "ok": true
+    },
+    {
+      "check": "comparison:onboarding_vs_fixture_commit:a_n",
+      "ok": true,
+      "value": 20
+    },
+    {
+      "check": "comparison:onboarding_vs_fixture_commit:b_n",
+      "ok": true,
+      "value": 20
+    }
+  ],
+  "git_commit": "68c949d20bfd0f1c464b533036db9c7adce0aa25",
+  "git_dirty": false,
+  "run": "revision/runs/r1_final_20261209",
+  "run_id": "r1_final_20261209",
+  "schema": "privabac.bench.verification.v2",
+  "status": "passed"
+}

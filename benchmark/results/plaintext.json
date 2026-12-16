@@ -1,0 +1,225 @@
+{
+  "runtime": "v25.4.0",
+  "platform": "darwin",
+  "architecture": "arm64",
+  "cpu": "Apple M4",
+  "blocks": 20,
+  "warmup_blocks_per_engine": 5,
+  "decisions_per_block": 8000,
+  "cases": [
+    {
+      "allow": false,
+      "authorized": 0,
+      "department": 1,
+      "role": 0
+    },
+    {
+      "allow": false,
+      "authorized": 1,
+      "department": 1,
+      "role": 0
+    },
+    {
+      "allow": false,
+      "authorized": 0,
+      "department": 2,
+      "role": 0
+    },
+    {
+      "allow": false,
+      "authorized": 1,
+      "department": 2,
+      "role": 0
+    },
+    {
+      "allow": false,
+      "authorized": 0,
+      "department": 1,
+      "role": 1
+    },
+    {
+      "allow": false,
+      "authorized": 1,
+      "department": 1,
+      "role": 1
+    },
+    {
+      "allow": false,
+      "authorized": 0,
+      "department": 2,
+      "role": 1
+    },
+    {
+      "allow": true,
+      "authorized": 1,
+      "department": 2,
+      "role": 1
+    }
+  ],
+  "samples": {
+    "JsonLogic 2.0.5": [
+      {
+        "elapsed_ns": 1988667,
+        "ns_per_decision": 248.583375
+      },
+      {
+        "elapsed_ns": 1988000,
+        "ns_per_decision": 248.5
+      },
+      {
+        "elapsed_ns": 1992000,
+        "ns_per_decision": 249
+      },
+      {
+        "elapsed_ns": 1967333,
+        "ns_per_decision": 245.916625
+      },
+      {
+        "elapsed_ns": 1975042,
+        "ns_per_decision": 246.88025
+      },
+      {
+        "elapsed_ns": 1972208,
+        "ns_per_decision": 246.526
+      },
+      {
+        "elapsed_ns": 1974250,
+        "ns_per_decision": 246.78125
+      },
+      {
+        "elapsed_ns": 1968250,
+        "ns_per_decision": 246.03125
+      },
+      {
+        "elapsed_ns": 1983584,
+        "ns_per_decision": 247.948
+      },
+      {
+        "elapsed_ns": 1989917,
+        "ns_per_decision": 248.739625
+      },
+      {
+        "elapsed_ns": 1976125,
+        "ns_per_decision": 247.015625
+      },
+      {
+        "elapsed_ns": 1991708,
+        "ns_per_decision": 248.9635
+      },
+      {
+        "elapsed_ns": 1978292,
+        "ns_per_decision": 247.2865
+      },
+      {
+        "elapsed_ns": 1985958,
+        "ns_per_decision": 248.24475
+      },
+      {
+        "elapsed_ns": 1984500,
+        "ns_per_decision": 248.0625
+      },
+      {
+        "elapsed_ns": 1980167,
+        "ns_per_decision": 247.520875
+      },
+      {
+        "elapsed_ns": 1955000,
+        "ns_per_decision": 244.375
+      },
+      {
+        "elapsed_ns": 1945250,
+        "ns_per_decision": 243.15625
+      },
+      {
+        "elapsed_ns": 1937416,
+        "ns_per_decision": 242.177
+      },
+      {
+        "elapsed_ns": 2004667,
+        "ns_per_decision": 250.583375
+      }
+    ],
+    "JMESPath.js 0.16.0": [
+      {
+        "elapsed_ns": 7991000,
+        "ns_per_decision": 998.875
+      },
+      {
+        "elapsed_ns": 7916500,
+        "ns_per_decision": 989.5625
+      },
+      {
+        "elapsed_ns": 7925583,
+        "ns_per_decision": 990.697875
+      },
+      {
+        "elapsed_ns": 7935917,
+        "ns_per_decision": 991.989625
+      },
+      {
+        "elapsed_ns": 7944458,
+        "ns_per_decision": 993.05725
+      },
+      {
+        "elapsed_ns": 7930625,
+        "ns_per_decision": 991.328125
+      },
+      {
+        "elapsed_ns": 7932084,
+        "ns_per_decision": 991.5105
+      },
+      {
+        "elapsed_ns": 8039042,
+        "ns_per_decision": 1004.88025
+      },
+      {
+        "elapsed_ns": 8001500,
+        "ns_per_decision": 1000.1875
+      },
+      {
+        "elapsed_ns": 7969208,
+        "ns_per_decision": 996.151
+      },
+      {
+        "elapsed_ns": 8023875,
+        "ns_per_decision": 1002.984375
+      },
+      {
+        "elapsed_ns": 8006250,
+        "ns_per_decision": 1000.78125
+      },
+      {
+        "elapsed_ns": 8023084,
+        "ns_per_decision": 1002.8855
+      },
+      {
+        "elapsed_ns": 7981084,
+        "ns_per_decision": 997.6355
+      },
+      {
+        "elapsed_ns": 7962583,
+        "ns_per_decision": 995.322875
+      },
+      {
+        "elapsed_ns": 7955625,
+        "ns_per_decision": 994.453125
+      },
+      {
+        "elapsed_ns": 7981417,
+        "ns_per_decision": 997.677125
+      },
+      {
+        "elapsed_ns": 8278917,
+        "ns_per_decision": 1034.864625
+      },
+      {
+        "elapsed_ns": 8033709,
+        "ns_per_decision": 1004.213625
+      },
+      {
+        "elapsed_ns": 8039042,
+        "ns_per_decision": 1004.88025
+      }
+    ]
+  }
+}

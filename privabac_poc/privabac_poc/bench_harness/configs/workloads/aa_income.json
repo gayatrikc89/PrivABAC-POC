@@ -1,0 +1,23 @@
+{
+  "name": "aa_income",
+  "description": "Controlled AA/FIP income predicate over a fixture TLSNotary statement.",
+  "fixture": "fixtures/aa_income_tlsnotary_presentation.json",
+  "profile": "profiles/aa_income_demo_profile.json",
+  "mode": "raw-field",
+  "predicate": {
+    "type": "numeric_gt",
+    "field": "statement.monthly_income",
+    "threshold": 100000
+  },
+  "selected_fields": ["statement.bank_name"],
+  "committee": {"n": 4, "t": 3},
+  "record": {
+    "subject": {"account_age_days": 900, "accreditation": "retail"},
+    "object": {
+      "statement.monthly_income": 185000,
+      "statement.cashflow_volatility": 0.18,
+      "statement.bank_name": "Demo Bank"
+    },
+    "environment": {"purpose": "credit-underwriting", "jurisdiction": "IN"}
+  }
+}

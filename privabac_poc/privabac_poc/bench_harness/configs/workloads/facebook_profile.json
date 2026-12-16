@@ -1,0 +1,39 @@
+{
+  "name": "facebook_profile",
+  "description": "Illustrative social-data fixture used by the existing control path.",
+  "fixture": "fixtures/facebook_tlsnotary_presentation.json",
+  "profile": "profiles/facebook_demo_profile.json",
+  "mode": "raw-field",
+  "predicate": {
+    "type": "numeric_gt",
+    "field": "profile.age",
+    "threshold": 18
+  },
+  "selected_fields": [
+    "profile.name",
+    "profile.city"
+  ],
+  "committee": {
+    "n": 4,
+    "t": 3
+  },
+  "record": {
+    "subject": {
+      "account_age_days": 900,
+      "accreditation": "retail"
+    },
+    "object": {
+      "profile.name": "Alice Example",
+      "profile.age": 30,
+      "profile.city": "Mumbai",
+      "profile.friends": [
+        "bob",
+        "carol"
+      ]
+    },
+    "environment": {
+      "purpose": "research",
+      "jurisdiction": "IN"
+    }
+  }
+}

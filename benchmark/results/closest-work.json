@@ -1,0 +1,236 @@
+{
+  "cases": [
+    {
+      "allow": false,
+      "authorized": 0,
+      "department": 1,
+      "role": 0
+    },
+    {
+      "allow": false,
+      "authorized": 1,
+      "department": 1,
+      "role": 0
+    },
+    {
+      "allow": false,
+      "authorized": 0,
+      "department": 2,
+      "role": 0
+    },
+    {
+      "allow": false,
+      "authorized": 1,
+      "department": 2,
+      "role": 0
+    },
+    {
+      "allow": false,
+      "authorized": 0,
+      "department": 1,
+      "role": 1
+    },
+    {
+      "allow": false,
+      "authorized": 1,
+      "department": 1,
+      "role": 1
+    },
+    {
+      "allow": false,
+      "authorized": 0,
+      "department": 2,
+      "role": 1
+    },
+    {
+      "allow": true,
+      "authorized": 1,
+      "department": 2,
+      "role": 1
+    }
+  ],
+  "circuits": [
+    {
+      "backend": "arkworks 0.6.0 Groth16 / BN254",
+      "constraints": 6267,
+      "iterations": 20,
+      "name": "PrivABAC C_match",
+      "proof_bytes": 128,
+      "public_inputs": 7,
+      "samples": [
+        {
+          "prove_ms": 59.894666,
+          "verify_ms": 0.808208
+        },
+        {
+          "prove_ms": 62.213917,
+          "verify_ms": 0.800625
+        },
+        {
+          "prove_ms": 59.445291999999995,
+          "verify_ms": 0.806666
+        },
+        {
+          "prove_ms": 56.834916,
+          "verify_ms": 0.8018329999999999
+        },
+        {
+          "prove_ms": 58.057125,
+          "verify_ms": 0.801625
+        },
+        {
+          "prove_ms": 58.510958,
+          "verify_ms": 0.798584
+        },
+        {
+          "prove_ms": 78.473792,
+          "verify_ms": 0.8232079999999999
+        },
+        {
+          "prove_ms": 58.498542,
+          "verify_ms": 0.798458
+        },
+        {
+          "prove_ms": 103.716375,
+          "verify_ms": 0.9205
+        },
+        {
+          "prove_ms": 78.305291,
+          "verify_ms": 0.811125
+        },
+        {
+          "prove_ms": 58.504917,
+          "verify_ms": 0.850333
+        },
+        {
+          "prove_ms": 58.91325,
+          "verify_ms": 0.800041
+        },
+        {
+          "prove_ms": 109.393542,
+          "verify_ms": 0.825416
+        },
+        {
+          "prove_ms": 73.868459,
+          "verify_ms": 0.807875
+        },
+        {
+          "prove_ms": 62.227709,
+          "verify_ms": 0.8337089999999999
+        },
+        {
+          "prove_ms": 60.815792,
+          "verify_ms": 0.8
+        },
+        {
+          "prove_ms": 57.479124999999996,
+          "verify_ms": 0.797417
+        },
+        {
+          "prove_ms": 62.326459,
+          "verify_ms": 0.822167
+        },
+        {
+          "prove_ms": 59.290833,
+          "verify_ms": 0.814917
+        },
+        {
+          "prove_ms": 57.971792,
+          "verify_ms": 0.7972090000000001
+        }
+      ],
+      "warmup": 1
+    },
+    {
+      "backend": "arkworks 0.6.0 Groth16 / BN254",
+      "constraints": 5,
+      "iterations": 20,
+      "name": "ZK-EHR AccessControl",
+      "proof_bytes": 128,
+      "public_inputs": 1,
+      "samples": [
+        {
+          "prove_ms": 1.26475,
+          "verify_ms": 0.6050829999999999
+        },
+        {
+          "prove_ms": 1.351375,
+          "verify_ms": 0.610959
+        },
+        {
+          "prove_ms": 1.240667,
+          "verify_ms": 0.5952919999999999
+        },
+        {
+          "prove_ms": 1.13025,
+          "verify_ms": 0.6059169999999999
+        },
+        {
+          "prove_ms": 1.304292,
+          "verify_ms": 0.612083
+        },
+        {
+          "prove_ms": 1.208917,
+          "verify_ms": 0.6020409999999999
+        },
+        {
+          "prove_ms": 1.2220829999999998,
+          "verify_ms": 0.600708
+        },
+        {
+          "prove_ms": 1.162792,
+          "verify_ms": 0.612958
+        },
+        {
+          "prove_ms": 1.2965,
+          "verify_ms": 0.612958
+        },
+        {
+          "prove_ms": 1.156,
+          "verify_ms": 0.592666
+        },
+        {
+          "prove_ms": 1.1282079999999999,
+          "verify_ms": 0.592375
+        },
+        {
+          "prove_ms": 1.09225,
+          "verify_ms": 0.607833
+        },
+        {
+          "prove_ms": 1.1220830000000002,
+          "verify_ms": 0.596584
+        },
+        {
+          "prove_ms": 1.1981249999999999,
+          "verify_ms": 0.595291
+        },
+        {
+          "prove_ms": 1.1820000000000002,
+          "verify_ms": 0.594125
+        },
+        {
+          "prove_ms": 1.1439169999999999,
+          "verify_ms": 0.589959
+        },
+        {
+          "prove_ms": 1.131333,
+          "verify_ms": 0.602291
+        },
+        {
+          "prove_ms": 1.103166,
+          "verify_ms": 0.588708
+        },
+        {
+          "prove_ms": 1.207125,
+          "verify_ms": 0.586458
+        },
+        {
+          "prove_ms": 1.199333,
+          "verify_ms": 0.603708
+        }
+      ],
+      "warmup": 1
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+# Keep line endings stable so the shell scripts and SHA256SUMS work after a Windows checkout
+* text=auto eol=lf
+*.sh text eol=lf
+SHA256SUMS text eol=lf
+Dockerfile text eol=lf
+*.ps1 text eol=crlf
+# Recorded run data is hashed by verify_packaged_run.py: never rewrite its bytes
+revision/runs/** -text
+benchmark/matrices/SHA256SUMS text eol=lf
+*.gz binary
+*.png binary
+*.pdf binary

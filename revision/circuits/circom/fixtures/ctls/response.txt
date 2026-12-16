@@ -1,0 +1,1 @@
+{"account":"acct_0123456789abcdef","name":"Alice","city":"Bengaluru","score":"42","tier":"gold"}

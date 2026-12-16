@@ -1,0 +1,21 @@
+{
+  "name": "privabac-circom-spike",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Time-boxed Circom feasibility spike for PrivABAC Cacct and Ctls (R1 revision)",
+  "license": "UNLICENSED",
+  "type": "commonjs",
+  "scripts": {
+    "fixtures": "node tools/gen_fixtures.mjs",
+    "build": "bash tools/build.sh",
+    "notary:verify": "node tools/verify_notary.mjs",
+    "binding:check": "node tools/check_binding.mjs"
+  },
+  "dependencies": {
+    "@ethereumjs/evm": "^3.1.1",
+    "@ethereumjs/util": "^9.1.0",
+    "circomlibjs": "0.1.7",
+    "snarkjs": "0.7.6",
+    "solc": "0.8.30"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "backend": "arkworks 0.6.0 Groth16 / BN254",
+  "constraints": 193045,
+  "iterations": 20,
+  "name": "tls",
+  "proof_bytes": 128,
+  "public_inputs": 14,
+  "samples": [
+    {
+      "prove_ms": 348.207334,
+      "verify_ms": 1.144916
+    },
+    {
+      "prove_ms": 343.865667,
+      "verify_ms": 1.208292
+    },
+    {
+      "prove_ms": 341.61987500000004,
+      "verify_ms": 1.148542
+    },
+    {
+      "prove_ms": 463.75475,
+      "verify_ms": 1.1432499999999999
+    },
+    {
+      "prove_ms": 348.402125,
+      "verify_ms": 1.171708
+    },
+    {
+      "prove_ms": 337.788417,
+      "verify_ms": 1.474
+    },
+    {
+      "prove_ms": 344.644833,
+      "verify_ms": 1.2565
+    },
+    {
+      "prove_ms": 364.01125,
+      "verify_ms": 1.418042
+    },
+    {
+      "prove_ms": 336.56225,
+      "verify_ms": 1.471125
+    },
+    {
+      "prove_ms": 343.14125,
+      "verify_ms": 1.210209
+    },
+    {
+      "prove_ms": 395.027833,
+      "verify_ms": 1.129875
+    },
+    {
+      "prove_ms": 354.42225,
+      "verify_ms": 1.276125
+    },
+    {
+      "prove_ms": 359.278167,
+      "verify_ms": 1.255416
+    },
+    {
+      "prove_ms": 340.44579200000004,
+      "verify_ms": 1.188583
+    },
+    {
+      "prove_ms": 344.424917,
+      "verify_ms": 1.1537920000000002
+    },
+    {
+      "prove_ms": 393.005834,
+      "verify_ms": 1.230375
+    },
+    {
+      "prove_ms": 384.048875,
+      "verify_ms": 1.1377920000000001
+    },
+    {
+      "prove_ms": 354.84074999999996,
+      "verify_ms": 1.215584
+    },
+    {
+      "prove_ms": 370.33437499999997,
+      "verify_ms": 1.2206249999999998
+    },
+    {
+      "prove_ms": 363.150417,
+      "verify_ms": 1.2822090000000002
+    }
+  ],
+  "warmup": 1
+}

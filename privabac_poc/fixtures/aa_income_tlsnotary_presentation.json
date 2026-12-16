@@ -1,0 +1,42 @@
+{
+  "schema": "privabac.tlsnotary.presentation.fixture.v1",
+  "server_name": "fip.example.invalid",
+  "request_url": "https://fip.example.invalid/aa/demo/statement",
+  "mode": "mpc-tls-fixture",
+  "notary_fingerprint": "fixture-notary-key-sha256:aa01",
+  "snapshot_epoch": 1765334400,
+  "results": [
+    {
+      "type": "RECV",
+      "part": "BODY",
+      "action": "REVEAL",
+      "name": "account.fi_account_ref",
+      "params": {"type": "json", "path": "account.fi_account_ref"},
+      "value": "aa-fi-account-ref-alice-001"
+    },
+    {
+      "type": "RECV",
+      "part": "BODY",
+      "action": "REVEAL",
+      "name": "statement.monthly_income",
+      "params": {"type": "json", "path": "statement.monthly_income"},
+      "value": 185000
+    },
+    {
+      "type": "RECV",
+      "part": "BODY",
+      "action": "REVEAL",
+      "name": "statement.cashflow_volatility",
+      "params": {"type": "json", "path": "statement.cashflow_volatility"},
+      "value": 0.18
+    },
+    {
+      "type": "RECV",
+      "part": "BODY",
+      "action": "REVEAL",
+      "name": "statement.bank_name",
+      "params": {"type": "json", "path": "statement.bank_name"},
+      "value": "Demo Bank"
+    }
+  ]
+}

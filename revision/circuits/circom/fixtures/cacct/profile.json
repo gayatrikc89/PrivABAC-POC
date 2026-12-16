@@ -1,0 +1,23 @@
+{
+  "header": "{\"alg\":\"RS256\",\"typ\":\"JWT\",\"kid\":\"k1\"}",
+  "payload": "{\"iss\":\"https://issuer.example\",\"sub\":\"acct_0123456789abcdef\",\"aud\":\"privabac-client\",\"exp\":1893456000,\"nonce\":\"0123456789abcdef0123456789abcdef\",\"iat\":1767225600}",
+  "signingInputLength": 270,
+  "periodIndex": 51,
+  "offsets": {
+    "issStart": 8,
+    "issLen": 22,
+    "subStart": 39,
+    "subLen": 21,
+    "audStart": 69,
+    "audLen": 15,
+    "expStart": 92,
+    "nonceStart": 112,
+    "nonceLen": 32
+  },
+  "expected": {
+    "acm": "18085039056788499272583385530919828684167921632396291773561800386787486174470",
+    "n_acct": "11941502608181680412372479753092227415197205136172810227888253343390877313979",
+    "exp": "1893456000"
+  },
+  "note": "prototype fixture; RSA key generated fresh by this script and not persisted"
+}

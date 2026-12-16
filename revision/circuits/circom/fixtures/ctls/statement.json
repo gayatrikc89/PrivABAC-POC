@@ -1,0 +1,11 @@
+{
+  "v": 1,
+  "domain": "api.example.com",
+  "certId": "sha256:prototype-cert",
+  "requestTemplate": "/v1/account/profile",
+  "respCom": "0x2ac4cdec1fc95a0bbb82e9e1f0f4a1723d29459917090a372c8eff8ae6c5fbf7",
+  "sessionId": "session-0001",
+  "epoch": 1893456000,
+  "parserVersion": "privabac-fixed-v1",
+  "stmtDigest": "0x16019fac7f689c99321ac87401228841e5e8ad4c04412aa02a794e27df7dcf28"
+}

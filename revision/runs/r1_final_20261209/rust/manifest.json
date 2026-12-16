@@ -1,0 +1,93 @@
+{
+  "adapter_metadata": {
+    "rust": {
+      "cpu": "Apple M4",
+      "logical_cpus": 10,
+      "os": "macOS 26.5.2",
+      "rustc": "rustc 1.97.1 (8bab26f4f 2026-07-14)",
+      "total_memory_bytes": 17179869184
+    }
+  },
+  "artifact_hashes": {
+    "privabac_poc/snark/crates/privabac-snark-cli/src/main.rs": "2e2ee7ea96f703cba8832945a633480cc3c81fe780ce75aae65cc94c96f88610",
+    "privabac_poc/tools/run_rust_suite.py": "8ddac1741040aac09c2a78e77717109f505f78d1021f139260a2c4719337d8f6"
+  },
+  "command": [
+    "$HOME/Downloads/_privabac_repo/r1-bench/privabac_poc/.venv/bin/python",
+    "tools/run_rust_suite.py",
+    "--iters",
+    "20",
+    "--run-id",
+    "r1_final_20261209",
+    "--out",
+    "$HOME/Downloads/_privabac_repo/r1-bench/revision/runs/r1_final_20261209/rust"
+  ],
+  "config": {
+    "raw": "$HOME/Downloads/_privabac_repo/r1-bench/revision/runs/r1_final_20261209/rust/rust_raw.json",
+    "suite": "rust_groth16"
+  },
+  "created_utc": "2026-12-09T05:43:42.292274+00:00",
+  "designs": [
+    "grant",
+    "match",
+    "release",
+    "use"
+  ],
+  "environment": {
+    "available_memory_bytes_at_start": 2602532864,
+    "cargo_path": "$HOME/.cargo/bin/cargo",
+    "cargo_version": "cargo 1.97.1 (c980f4866 2026-06-30)",
+    "circom_path": null,
+    "circom_version": null,
+    "cpu_count": 10,
+    "cpu_percent_at_start": 27.4,
+    "cwd": "$HOME/Downloads/_privabac_repo/r1-bench/privabac_poc",
+    "docker_path": "/usr/local/bin/docker",
+    "docker_version": "Docker version 29.1.2, build 890dcca",
+    "load_average": [
+      3.11328125,
+      3.6796875,
+      4.1708984375
+    ],
+    "machine": "arm64",
+    "node_path": "/opt/homebrew/bin/node",
+    "node_version": "v25.4.0",
+    "npm_path": "/opt/homebrew/bin/npm",
+    "npm_version": "11.7.0",
+    "pip_freeze": "cffi==2.1.1\ncryptography==50.0.2\niniconfig==2.3.1\nnumpy==2.5.5\npackaging==26.4\npluggy==1.7.0\npsutil==7.2.2\npycparser==3.12\nPygments==2.21.0\npytest==9.2.0\nscipy==1.18.1",
+    "platform": "macOS-26.5.2-arm64-arm-64bit",
+    "processor": "arm",
+    "python": "3.12.16 (main, Oct 25 2026, 18:24:37) [Clang 21.0.0 (clang-2100.3.34.2)]",
+    "python_executable": "$HOME/Downloads/_privabac_repo/r1-bench/privabac_poc/.venv/bin/python",
+    "python_packages": {
+      "cryptography": "50.0.2",
+      "psutil": "7.2.2",
+      "pytest": "9.2.0",
+      "scipy": "1.18.1"
+    },
+    "release": "25.5.0",
+    "rustc_path": "$HOME/.cargo/bin/rustc",
+    "rustc_version": "rustc 1.97.1 (8bab26f4f 2026-07-14)",
+    "snarkjs_path": null,
+    "snarkjs_version": null,
+    "solc_path": null,
+    "solc_version": null,
+    "system": "Darwin",
+    "total_memory_bytes": 17179869184
+  },
+  "git": {
+    "branch": "revision/r1-bench",
+    "commit": "68c949d20bfd0f1c464b533036db9c7adce0aa25",
+    "dirty": false,
+    "short_commit": "68c949d20bfd",
+    "status_porcelain": []
+  },
+  "iterations": 20,
+  "run_id": "r1_final_20261209",
+  "schema": "privabac.bench.manifest.v1",
+  "seed": 0,
+  "warmup": 1,
+  "workload": {
+    "name": "snark_suite"
+  }
+}

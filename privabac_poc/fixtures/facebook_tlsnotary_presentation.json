@@ -1,0 +1,50 @@
+{
+  "schema": "privabac.tlsnotary.presentation.fixture.v1",
+  "server_name": "facebook.com",
+  "request_url": "https://www.facebook.com/api/graphql-or-profile-endpoint-demo",
+  "mode": "mpc-tls-fixture",
+  "notary_fingerprint": "fixture-notary-key-sha256:4a3f",
+  "snapshot_epoch": 1765334400,
+  "results": [
+    {
+      "type": "RECV",
+      "part": "BODY",
+      "action": "REVEAL",
+      "name": "account.app_scoped_subject",
+      "params": {"type": "json", "path": "account.app_scoped_subject"},
+      "value": "fb-pairwise-subject-for-privabac-demo-app-123"
+    },
+    {
+      "type": "RECV",
+      "part": "BODY",
+      "action": "REVEAL",
+      "name": "profile.name",
+      "params": {"type": "json", "path": "profile.name"},
+      "value": "Alice Example"
+    },
+    {
+      "type": "RECV",
+      "part": "BODY",
+      "action": "REVEAL",
+      "name": "profile.age",
+      "params": {"type": "json", "path": "profile.age"},
+      "value": 29
+    },
+    {
+      "type": "RECV",
+      "part": "BODY",
+      "action": "REVEAL",
+      "name": "profile.city",
+      "params": {"type": "json", "path": "profile.city"},
+      "value": "Mumbai"
+    },
+    {
+      "type": "RECV",
+      "part": "BODY",
+      "action": "REVEAL",
+      "name": "profile.friends",
+      "params": {"type": "json", "path": "profile.friends"},
+      "value": ["bob-app-scoped-id", "carol-app-scoped-id"]
+    }
+  ]
+}

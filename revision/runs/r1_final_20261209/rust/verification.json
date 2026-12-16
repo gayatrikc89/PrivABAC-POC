@@ -1,0 +1,1100 @@
+{
+  "checks": [
+    {
+      "check": "git_clean",
+      "dirty": false,
+      "ok": true
+    },
+    {
+      "check": "artifact_hashes_present",
+      "count": 2,
+      "ok": true
+    },
+    {
+      "check": "artifact:privabac_poc/snark/crates/privabac-snark-cli/src/main.rs",
+      "ok": true
+    },
+    {
+      "check": "artifact:privabac_poc/tools/run_rust_suite.py",
+      "ok": true
+    },
+    {
+      "check": "grant:sample_count",
+      "ok": true,
+      "value": 20
+    },
+    {
+      "check": "grant:all_ok",
+      "failed": 0,
+      "ok": true
+    },
+    {
+      "check": "grant:summary_n",
+      "ok": true,
+      "value": 20
+    },
+    {
+      "actual": 12285.0,
+      "check": "grant:metrics:constraints:mean",
+      "expected": 12285.0,
+      "ok": true
+    },
+    {
+      "actual": 0.0,
+      "check": "grant:metrics:constraints:sd",
+      "expected": 0.0,
+      "ok": true
+    },
+    {
+      "actual": 12285.0,
+      "check": "grant:metrics:constraints:median",
+      "expected": 12285.0,
+      "ok": true
+    },
+    {
+      "actual": 12285.0,
+      "check": "grant:metrics:constraints:p95",
+      "expected": 12285.0,
+      "ok": true
+    },
+    {
+      "actual": 12285.0,
+      "check": "grant:metrics:constraints:p99",
+      "expected": 12285.0,
+      "ok": true
+    },
+    {
+      "actual": 12285.0,
+      "check": "grant:metrics:constraints:min",
+      "expected": 12285.0,
+      "ok": true
+    },
+    {
+      "actual": 12285.0,
+      "check": "grant:metrics:constraints:max",
+      "expected": 12285.0,
+      "ok": true
+    },
+    {
+      "actual": 128.0,
+      "check": "grant:metrics:proof_size_bytes:mean",
+      "expected": 128.0,
+      "ok": true
+    },
+    {
+      "actual": 0.0,
+      "check": "grant:metrics:proof_size_bytes:sd",
+      "expected": 0.0,
+      "ok": true
+    },
+    {
+      "actual": 128.0,
+      "check": "grant:metrics:proof_size_bytes:median",
+      "expected": 128.0,
+      "ok": true
+    },
+    {
+      "actual": 128.0,
+      "check": "grant:metrics:proof_size_bytes:p95",
+      "expected": 128.0,
+      "ok": true
+    },
+    {
+      "actual": 128.0,
+      "check": "grant:metrics:proof_size_bytes:p99",
+      "expected": 128.0,
+      "ok": true
+    },
+    {
+      "actual": 128.0,
+      "check": "grant:metrics:proof_size_bytes:min",
+      "expected": 128.0,
+      "ok": true
+    },
+    {
+      "actual": 128.0,
+      "check": "grant:metrics:proof_size_bytes:max",
+      "expected": 128.0,
+      "ok": true
+    },
+    {
+      "actual": 2495312.0,
+      "check": "grant:metrics:proving_key_size_bytes:mean",
+      "expected": 2495312.0,
+      "ok": true
+    },
+    {
+      "actual": 0.0,
+      "check": "grant:metrics:proving_key_size_bytes:sd",
+      "expected": 0.0,
+      "ok": true
+    },
+    {
+      "actual": 2495312.0,
+      "check": "grant:metrics:proving_key_size_bytes:median",
+      "expected": 2495312.0,
+      "ok": true
+    },
+    {
+      "actual": 2495312.0,
+      "check": "grant:metrics:proving_key_size_bytes:p95",
+      "expected": 2495312.0,
+      "ok": true
+    },
+    {
+      "actual": 2495312.0,
+      "check": "grant:metrics:proving_key_size_bytes:p99",
+      "expected": 2495312.0,
+      "ok": true
+    },
+    {
+      "actual": 2495312.0,
+      "check": "grant:metrics:proving_key_size_bytes:min",
+      "expected": 2495312.0,
+      "ok": true
+    },
+    {
+      "actual": 2495312.0,
+      "check": "grant:metrics:proving_key_size_bytes:max",
+      "expected": 2495312.0,
+      "ok": true
+    },
+    {
+      "actual": 11.0,
+      "check": "grant:metrics:public_inputs:mean",
+      "expected": 11.0,
+      "ok": true
+    },
+    {
+      "actual": 0.0,
+      "check": "grant:metrics:public_inputs:sd",
+      "expected": 0.0,
+      "ok": true
+    },
+    {
+      "actual": 11.0,
+      "check": "grant:metrics:public_inputs:median",
+      "expected": 11.0,
+      "ok": true
+    },
+    {
+      "actual": 11.0,
+      "check": "grant:metrics:public_inputs:p95",
+      "expected": 11.0,
+      "ok": true
+    },
+    {
+      "actual": 11.0,
+      "check": "grant:metrics:public_inputs:p99",
+      "expected": 11.0,
+      "ok": true
+    },
+    {
+      "actual": 11.0,
+      "check": "grant:metrics:public_inputs:min",
+      "expected": 11.0,
+      "ok": true
+    },
+    {
+      "actual": 11.0,
+      "check": "grant:metrics:public_inputs:max",
+      "expected": 11.0,
+      "ok": true
+    },
+    {
+      "actual": 118.148875,
+      "check": "grant:metrics:setup_ms:mean",
+      "expected": 118.148875,
+      "ok": true
+    },
+    {
+      "actual": 0.0,
+      "check": "grant:metrics:setup_ms:sd",
+      "expected": 0.0,
+      "ok": true
+    },
+    {
+      "actual": 118.148875,
+      "check": "grant:metrics:setup_ms:median",
+      "expected": 118.148875,
+      "ok": true
+    },
+    {
+      "actual": 118.148875,
+      "check": "grant:metrics:setup_ms:p95",
+      "expected": 118.148875,
+      "ok": true
+    },
+    {
+      "actual": 118.148875,
+      "check": "grant:metrics:setup_ms:p99",
+      "expected": 118.148875,
+      "ok": true
+    },
+    {
+      "actual": 118.148875,
+      "check": "grant:metrics:setup_ms:min",
+      "expected": 118.148875,
+      "ok": true
+    },
+    {
+      "actual": 118.148875,
+      "check": "grant:metrics:setup_ms:max",
+      "expected": 118.148875,
+      "ok": true
+    },
+    {
+      "actual": 616.0,
+      "check": "grant:metrics:verifying_key_size_bytes:mean",
+      "expected": 616.0,
+      "ok": true
+    },
+    {
+      "actual": 0.0,
+      "check": "grant:metrics:verifying_key_size_bytes:sd",
+      "expected": 0.0,
+      "ok": true
+    },
+    {
+      "actual": 616.0,
+      "check": "grant:metrics:verifying_key_size_bytes:median",
+      "expected": 616.0,
+      "ok": true
+    },
+    {
+      "actual": 616.0,
+      "check": "grant:metrics:verifying_key_size_bytes:p95",
+      "expected": 616.0,
+      "ok": true
+    },
+    {
+      "actual": 616.0,
+      "check": "grant:metrics:verifying_key_size_bytes:p99",
+      "expected": 616.0,
+      "ok": true
+    },
+    {
+      "actual": 616.0,
+      "check": "grant:metrics:verifying_key_size_bytes:min",
+      "expected": 616.0,
+      "ok": true
+    },
+    {
+      "actual": 616.0,
+      "check": "grant:metrics:verifying_key_size_bytes:max",
+      "expected": 616.0,
+      "ok": true
+    },
+    {
+      "check": "match:sample_count",
+      "ok": true,
+      "value": 20
+    },
+    {
+      "check": "match:all_ok",
+      "failed": 0,
+      "ok": true
+    },
+    {
+      "check": "match:summary_n",
+      "ok": true,
+      "value": 20
+    },
+    {
+      "actual": 6267.0,
+      "check": "match:metrics:constraints:mean",
+      "expected": 6267.0,
+      "ok": true
+    },
+    {
+      "actual": 0.0,
+      "check": "match:metrics:constraints:sd",
+      "expected": 0.0,
+      "ok": true
+    },
+    {
+      "actual": 6267.0,
+      "check": "match:metrics:constraints:median",
+      "expected": 6267.0,
+      "ok": true
+    },
+    {
+      "actual": 6267.0,
+      "check": "match:metrics:constraints:p95",
+      "expected": 6267.0,
+      "ok": true
+    },
+    {
+      "actual": 6267.0,
+      "check": "match:metrics:constraints:p99",
+      "expected": 6267.0,
+      "ok": true
+    },
+    {
+      "actual": 6267.0,
+      "check": "match:metrics:constraints:min",
+      "expected": 6267.0,
+      "ok": true
+    },
+    {
+      "actual": 6267.0,
+      "check": "match:metrics:constraints:max",
+      "expected": 6267.0,
+      "ok": true
+    },
+    {
+      "actual": 128.0,
+      "check": "match:metrics:proof_size_bytes:mean",
+      "expected": 128.0,
+      "ok": true
+    },
+    {
+      "actual": 0.0,
+      "check": "match:metrics:proof_size_bytes:sd",
+      "expected": 0.0,
+      "ok": true
+    },
+    {
+      "actual": 128.0,
+      "check": "match:metrics:proof_size_bytes:median",
+      "expected": 128.0,
+      "ok": true
+    },
+    {
+      "actual": 128.0,
+      "check": "match:metrics:proof_size_bytes:p95",
+      "expected": 128.0,
+      "ok": true
+    },
+    {
+      "actual": 128.0,
+      "check": "match:metrics:proof_size_bytes:p99",
+      "expected": 128.0,
+      "ok": true
+    },
+    {
+      "actual": 128.0,
+      "check": "match:metrics:proof_size_bytes:min",
+      "expected": 128.0,
+      "ok": true
+    },
+    {
+      "actual": 128.0,
+      "check": "match:metrics:proof_size_bytes:max",
+      "expected": 128.0,
+      "ok": true
+    },
+    {
+      "actual": 1265488.0,
+      "check": "match:metrics:proving_key_size_bytes:mean",
+      "expected": 1265488.0,
+      "ok": true
+    },
+    {
+      "actual": 0.0,
+      "check": "match:metrics:proving_key_size_bytes:sd",
+      "expected": 0.0,
+      "ok": true
+    },
+    {
+      "actual": 1265488.0,
+      "check": "match:metrics:proving_key_size_bytes:median",
+      "expected": 1265488.0,
+      "ok": true
+    },
+    {
+      "actual": 1265488.0,
+      "check": "match:metrics:proving_key_size_bytes:p95",
+      "expected": 1265488.0,
+      "ok": true
+    },
+    {
+      "actual": 1265488.0,
+      "check": "match:metrics:proving_key_size_bytes:p99",
+      "expected": 1265488.0,
+      "ok": true
+    },
+    {
+      "actual": 1265488.0,
+      "check": "match:metrics:proving_key_size_bytes:min",
+      "expected": 1265488.0,
+      "ok": true
+    },
+    {
+      "actual": 1265488.0,
+      "check": "match:metrics:proving_key_size_bytes:max",
+      "expected": 1265488.0,
+      "ok": true
+    },
+    {
+      "actual": 7.0,
+      "check": "match:metrics:public_inputs:mean",
+      "expected": 7.0,
+      "ok": true
+    },
+    {
+      "actual": 0.0,
+      "check": "match:metrics:public_inputs:sd",
+      "expected": 0.0,
+      "ok": true
+    },
+    {
+      "actual": 7.0,
+      "check": "match:metrics:public_inputs:median",
+      "expected": 7.0,
+      "ok": true
+    },
+    {
+      "actual": 7.0,
+      "check": "match:metrics:public_inputs:p95",
+      "expected": 7.0,
+      "ok": true
+    },
+    {
+      "actual": 7.0,
+      "check": "match:metrics:public_inputs:p99",
+      "expected": 7.0,
+      "ok": true
+    },
+    {
+      "actual": 7.0,
+      "check": "match:metrics:public_inputs:min",
+      "expected": 7.0,
+      "ok": true
+    },
+    {
+      "actual": 7.0,
+      "check": "match:metrics:public_inputs:max",
+      "expected": 7.0,
+      "ok": true
+    },
+    {
+      "actual": 74.17033400000001,
+      "check": "match:metrics:setup_ms:mean",
+      "expected": 74.17033400000001,
+      "ok": true
+    },
+    {
+      "actual": 0.0,
+      "check": "match:metrics:setup_ms:sd",
+      "expected": 0.0,
+      "ok": true
+    },
+    {
+      "actual": 74.17033400000001,
+      "check": "match:metrics:setup_ms:median",
+      "expected": 74.17033400000001,
+      "ok": true
+    },
+    {
+      "actual": 74.17033400000001,
+      "check": "match:metrics:setup_ms:p95",
+      "expected": 74.17033400000001,
+      "ok": true
+    },
+    {
+      "actual": 74.17033400000001,
+      "check": "match:metrics:setup_ms:p99",
+      "expected": 74.17033400000001,
+      "ok": true
+    },
+    {
+      "actual": 74.17033400000001,
+      "check": "match:metrics:setup_ms:min",
+      "expected": 74.17033400000001,
+      "ok": true
+    },
+    {
+      "actual": 74.17033400000001,
+      "check": "match:metrics:setup_ms:max",
+      "expected": 74.17033400000001,
+      "ok": true
+    },
+    {
+      "actual": 488.0,
+      "check": "match:metrics:verifying_key_size_bytes:mean",
+      "expected": 488.0,
+      "ok": true
+    },
+    {
+      "actual": 0.0,
+      "check": "match:metrics:verifying_key_size_bytes:sd",
+      "expected": 0.0,
+      "ok": true
+    },
+    {
+      "actual": 488.0,
+      "check": "match:metrics:verifying_key_size_bytes:median",
+      "expected": 488.0,
+      "ok": true
+    },
+    {
+      "actual": 488.0,
+      "check": "match:metrics:verifying_key_size_bytes:p95",
+      "expected": 488.0,
+      "ok": true
+    },
+    {
+      "actual": 488.0,
+      "check": "match:metrics:verifying_key_size_bytes:p99",
+      "expected": 488.0,
+      "ok": true
+    },
+    {
+      "actual": 488.0,
+      "check": "match:metrics:verifying_key_size_bytes:min",
+      "expected": 488.0,
+      "ok": true
+    },
+    {
+      "actual": 488.0,
+      "check": "match:metrics:verifying_key_size_bytes:max",
+      "expected": 488.0,
+      "ok": true
+    },
+    {
+      "check": "release:sample_count",
+      "ok": true,
+      "value": 20
+    },
+    {
+      "check": "release:all_ok",
+      "failed": 0,
+      "ok": true
+    },
+    {
+      "check": "release:summary_n",
+      "ok": true,
+      "value": 20
+    },
+    {
+      "actual": 7698.0,
+      "check": "release:metrics:constraints:mean",
+      "expected": 7698.0,
+      "ok": true
+    },
+    {
+      "actual": 0.0,
+      "check": "release:metrics:constraints:sd",
+      "expected": 0.0,
+      "ok": true
+    },
+    {
+      "actual": 7698.0,
+      "check": "release:metrics:constraints:median",
+      "expected": 7698.0,
+      "ok": true
+    },
+    {
+      "actual": 7698.0,
+      "check": "release:metrics:constraints:p95",
+      "expected": 7698.0,
+      "ok": true
+    },
+    {
+      "actual": 7698.0,
+      "check": "release:metrics:constraints:p99",
+      "expected": 7698.0,
+      "ok": true
+    },
+    {
+      "actual": 7698.0,
+      "check": "release:metrics:constraints:min",
+      "expected": 7698.0,
+      "ok": true
+    },
+    {
+      "actual": 7698.0,
+      "check": "release:metrics:constraints:max",
+      "expected": 7698.0,
+      "ok": true
+    },
+    {
+      "actual": 128.0,
+      "check": "release:metrics:proof_size_bytes:mean",
+      "expected": 128.0,
+      "ok": true
+    },
+    {
+      "actual": 0.0,
+      "check": "release:metrics:proof_size_bytes:sd",
+      "expected": 0.0,
+      "ok": true
+    },
+    {
+      "actual": 128.0,
+      "check": "release:metrics:proof_size_bytes:median",
+      "expected": 128.0,
+      "ok": true
+    },
+    {
+      "actual": 128.0,
+      "check": "release:metrics:proof_size_bytes:p95",
+      "expected": 128.0,
+      "ok": true
+    },
+    {
+      "actual": 128.0,
+      "check": "release:metrics:proof_size_bytes:p99",
+      "expected": 128.0,
+      "ok": true
+    },
+    {
+      "actual": 128.0,
+      "check": "release:metrics:proof_size_bytes:min",
+      "expected": 128.0,
+      "ok": true
+    },
+    {
+      "actual": 128.0,
+      "check": "release:metrics:proof_size_bytes:max",
+      "expected": 128.0,
+      "ok": true
+    },
+    {
+      "actual": 1497808.0,
+      "check": "release:metrics:proving_key_size_bytes:mean",
+      "expected": 1497808.0,
+      "ok": true
+    },
+    {
+      "actual": 0.0,
+      "check": "release:metrics:proving_key_size_bytes:sd",
+      "expected": 0.0,
+      "ok": true
+    },
+    {
+      "actual": 1497808.0,
+      "check": "release:metrics:proving_key_size_bytes:median",
+      "expected": 1497808.0,
+      "ok": true
+    },
+    {
+      "actual": 1497808.0,
+      "check": "release:metrics:proving_key_size_bytes:p95",
+      "expected": 1497808.0,
+      "ok": true
+    },
+    {
+      "actual": 1497808.0,
+      "check": "release:metrics:proving_key_size_bytes:p99",
+      "expected": 1497808.0,
+      "ok": true
+    },
+    {
+      "actual": 1497808.0,
+      "check": "release:metrics:proving_key_size_bytes:min",
+      "expected": 1497808.0,
+      "ok": true
+    },
+    {
+      "actual": 1497808.0,
+      "check": "release:metrics:proving_key_size_bytes:max",
+      "expected": 1497808.0,
+      "ok": true
+    },
+    {
+      "actual": 14.0,
+      "check": "release:metrics:public_inputs:mean",
+      "expected": 14.0,
+      "ok": true
+    },
+    {
+      "actual": 0.0,
+      "check": "release:metrics:public_inputs:sd",
+      "expected": 0.0,
+      "ok": true
+    },
+    {
+      "actual": 14.0,
+      "check": "release:metrics:public_inputs:median",
+      "expected": 14.0,
+      "ok": true
+    },
+    {
+      "actual": 14.0,
+      "check": "release:metrics:public_inputs:p95",
+      "expected": 14.0,
+      "ok": true
+    },
+    {
+      "actual": 14.0,
+      "check": "release:metrics:public_inputs:p99",
+      "expected": 14.0,
+      "ok": true
+    },
+    {
+      "actual": 14.0,
+      "check": "release:metrics:public_inputs:min",
+      "expected": 14.0,
+      "ok": true
+    },
+    {
+      "actual": 14.0,
+      "check": "release:metrics:public_inputs:max",
+      "expected": 14.0,
+      "ok": true
+    },
+    {
+      "actual": 65.171,
+      "check": "release:metrics:setup_ms:mean",
+      "expected": 65.171,
+      "ok": true
+    },
+    {
+      "actual": 0.0,
+      "check": "release:metrics:setup_ms:sd",
+      "expected": 0.0,
+      "ok": true
+    },
+    {
+      "actual": 65.171,
+      "check": "release:metrics:setup_ms:median",
+      "expected": 65.171,
+      "ok": true
+    },
+    {
+      "actual": 65.171,
+      "check": "release:metrics:setup_ms:p95",
+      "expected": 65.171,
+      "ok": true
+    },
+    {
+      "actual": 65.171,
+      "check": "release:metrics:setup_ms:p99",
+      "expected": 65.171,
+      "ok": true
+    },
+    {
+      "actual": 65.171,
+      "check": "release:metrics:setup_ms:min",
+      "expected": 65.171,
+      "ok": true
+    },
+    {
+      "actual": 65.171,
+      "check": "release:metrics:setup_ms:max",
+      "expected": 65.171,
+      "ok": true
+    },
+    {
+      "actual": 712.0,
+      "check": "release:metrics:verifying_key_size_bytes:mean",
+      "expected": 712.0,
+      "ok": true
+    },
+    {
+      "actual": 0.0,
+      "check": "release:metrics:verifying_key_size_bytes:sd",
+      "expected": 0.0,
+      "ok": true
+    },
+    {
+      "actual": 712.0,
+      "check": "release:metrics:verifying_key_size_bytes:median",
+      "expected": 712.0,
+      "ok": true
+    },
+    {
+      "actual": 712.0,
+      "check": "release:metrics:verifying_key_size_bytes:p95",
+      "expected": 712.0,
+      "ok": true
+    },
+    {
+      "actual": 712.0,
+      "check": "release:metrics:verifying_key_size_bytes:p99",
+      "expected": 712.0,
+      "ok": true
+    },
+    {
+      "actual": 712.0,
+      "check": "release:metrics:verifying_key_size_bytes:min",
+      "expected": 712.0,
+      "ok": true
+    },
+    {
+      "actual": 712.0,
+      "check": "release:metrics:verifying_key_size_bytes:max",
+      "expected": 712.0,
+      "ok": true
+    },
+    {
+      "check": "use:sample_count",
+      "ok": true,
+      "value": 20
+    },
+    {
+      "check": "use:all_ok",
+      "failed": 0,
+      "ok": true
+    },
+    {
+      "check": "use:summary_n",
+      "ok": true,
+      "value": 20
+    },
+    {
+      "actual": 2874.0,
+      "check": "use:metrics:constraints:mean",
+      "expected": 2874.0,
+      "ok": true
+    },
+    {
+      "actual": 0.0,
+      "check": "use:metrics:constraints:sd",
+      "expected": 0.0,
+      "ok": true
+    },
+    {
+      "actual": 2874.0,
+      "check": "use:metrics:constraints:median",
+      "expected": 2874.0,
+      "ok": true
+    },
+    {
+      "actual": 2874.0,
+      "check": "use:metrics:constraints:p95",
+      "expected": 2874.0,
+      "ok": true
+    },
+    {
+      "actual": 2874.0,
+      "check": "use:metrics:constraints:p99",
+      "expected": 2874.0,
+      "ok": true
+    },
+    {
+      "actual": 2874.0,
+      "check": "use:metrics:constraints:min",
+      "expected": 2874.0,
+      "ok": true
+    },
+    {
+      "actual": 2874.0,
+      "check": "use:metrics:constraints:max",
+      "expected": 2874.0,
+      "ok": true
+    },
+    {
+      "actual": 128.0,
+      "check": "use:metrics:proof_size_bytes:mean",
+      "expected": 128.0,
+      "ok": true
+    },
+    {
+      "actual": 0.0,
+      "check": "use:metrics:proof_size_bytes:sd",
+      "expected": 0.0,
+      "ok": true
+    },
+    {
+      "actual": 128.0,
+      "check": "use:metrics:proof_size_bytes:median",
+      "expected": 128.0,
+      "ok": true
+    },
+    {
+      "actual": 128.0,
+      "check": "use:metrics:proof_size_bytes:p95",
+      "expected": 128.0,
+      "ok": true
+    },
+    {
+      "actual": 128.0,
+      "check": "use:metrics:proof_size_bytes:p99",
+      "expected": 128.0,
+      "ok": true
+    },
+    {
+      "actual": 128.0,
+      "check": "use:metrics:proof_size_bytes:min",
+      "expected": 128.0,
+      "ok": true
+    },
+    {
+      "actual": 128.0,
+      "check": "use:metrics:proof_size_bytes:max",
+      "expected": 128.0,
+      "ok": true
+    },
+    {
+      "actual": 591856.0,
+      "check": "use:metrics:proving_key_size_bytes:mean",
+      "expected": 591856.0,
+      "ok": true
+    },
+    {
+      "actual": 0.0,
+      "check": "use:metrics:proving_key_size_bytes:sd",
+      "expected": 0.0,
+      "ok": true
+    },
+    {
+      "actual": 591856.0,
+      "check": "use:metrics:proving_key_size_bytes:median",
+      "expected": 591856.0,
+      "ok": true
+    },
+    {
+      "actual": 591856.0,
+      "check": "use:metrics:proving_key_size_bytes:p95",
+      "expected": 591856.0,
+      "ok": true
+    },
+    {
+      "actual": 591856.0,
+      "check": "use:metrics:proving_key_size_bytes:p99",
+      "expected": 591856.0,
+      "ok": true
+    },
+    {
+      "actual": 591856.0,
+      "check": "use:metrics:proving_key_size_bytes:min",
+      "expected": 591856.0,
+      "ok": true
+    },
+    {
+      "actual": 591856.0,
+      "check": "use:metrics:proving_key_size_bytes:max",
+      "expected": 591856.0,
+      "ok": true
+    },
+    {
+      "actual": 11.0,
+      "check": "use:metrics:public_inputs:mean",
+      "expected": 11.0,
+      "ok": true
+    },
+    {
+      "actual": 0.0,
+      "check": "use:metrics:public_inputs:sd",
+      "expected": 0.0,
+      "ok": true
+    },
+    {
+      "actual": 11.0,
+      "check": "use:metrics:public_inputs:median",
+      "expected": 11.0,
+      "ok": true
+    },
+    {
+      "actual": 11.0,
+      "check": "use:metrics:public_inputs:p95",
+      "expected": 11.0,
+      "ok": true
+    },
+    {
+      "actual": 11.0,
+      "check": "use:metrics:public_inputs:p99",
+      "expected": 11.0,
+      "ok": true
+    },
+    {
+      "actual": 11.0,
+      "check": "use:metrics:public_inputs:min",
+      "expected": 11.0,
+      "ok": true
+    },
+    {
+      "actual": 11.0,
+      "check": "use:metrics:public_inputs:max",
+      "expected": 11.0,
+      "ok": true
+    },
+    {
+      "actual": 29.748584,
+      "check": "use:metrics:setup_ms:mean",
+      "expected": 29.748584,
+      "ok": true
+    },
+    {
+      "actual": 0.0,
+      "check": "use:metrics:setup_ms:sd",
+      "expected": 0.0,
+      "ok": true
+    },
+    {
+      "actual": 29.748584,
+      "check": "use:metrics:setup_ms:median",
+      "expected": 29.748584,
+      "ok": true
+    },
+    {
+      "actual": 29.748584,
+      "check": "use:metrics:setup_ms:p95",
+      "expected": 29.748584,
+      "ok": true
+    },
+    {
+      "actual": 29.748584,
+      "check": "use:metrics:setup_ms:p99",
+      "expected": 29.748584,
+      "ok": true
+    },
+    {
+      "actual": 29.748584,
+      "check": "use:metrics:setup_ms:min",
+      "expected": 29.748584,
+      "ok": true
+    },
+    {
+      "actual": 29.748584,
+      "check": "use:metrics:setup_ms:max",
+      "expected": 29.748584,
+      "ok": true
+    },
+    {
+      "actual": 616.0,
+      "check": "use:metrics:verifying_key_size_bytes:mean",
+      "expected": 616.0,
+      "ok": true
+    },
+    {
+      "actual": 0.0,
+      "check": "use:metrics:verifying_key_size_bytes:sd",
+      "expected": 0.0,
+      "ok": true
+    },
+    {
+      "actual": 616.0,
+      "check": "use:metrics:verifying_key_size_bytes:median",
+      "expected": 616.0,
+      "ok": true
+    },
+    {
+      "actual": 616.0,
+      "check": "use:metrics:verifying_key_size_bytes:p95",
+      "expected": 616.0,
+      "ok": true
+    },
+    {
+      "actual": 616.0,
+      "check": "use:metrics:verifying_key_size_bytes:p99",
+      "expected": 616.0,
+      "ok": true
+    },
+    {
+      "actual": 616.0,
+      "check": "use:metrics:verifying_key_size_bytes:min",
+      "expected": 616.0,
+      "ok": true
+    },
+    {
+      "actual": 616.0,
+      "check": "use:metrics:verifying_key_size_bytes:max",
+      "expected": 616.0,
+      "ok": true
+    },
+    {
+      "check": "comparisons_is_object",
+      "ok": true
+    }
+  ],
+  "git_commit": "68c949d20bfd0f1c464b533036db9c7adce0aa25",
+  "git_dirty": false,
+  "run": "revision/runs/r1_final_20261209/rust",
+  "run_id": "r1_final_20261209",
+  "schema": "privabac.bench.verification.v2",
+  "status": "passed"
+}
