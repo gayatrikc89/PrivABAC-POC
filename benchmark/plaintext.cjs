@@ -3,8 +3,15 @@ const fs = require("node:fs");
 const os = require("node:os");
 const jsonLogic = require("./vendor/json-logic.js");
 const jmespath = require("./vendor/jmespath.js");
+const cedar = require("./vendor/cedar-wasm-4.16.0/cedar_wasm.js");
 
-const { cases } = JSON.parse(fs.readFileSync(process.argv[2], "utf8"));
+// Cases come from closest-work.json; without an argument the same eight
+// records are enumerated here, so the plaintext table can be rerun alone.
+const cases = process.argv[2]
+  ? JSON.parse(fs.readFileSync(process.argv[2], "utf8")).cases
+  : [0, 1].flatMap((role) => [1, 2].flatMap((department) => [0, 1].map(
+      (authorized) => ({ role, department, authorized,
+        allow: role === 1 && department === 2 && authorized === 1 }))));
 const rule = {
   and: [
     { "===": [{ var: "role" }, 1] },
@@ -13,9 +20,37 @@ const rule = {
   ],
 };
 const query = "role == `1` && department == `2` && authorized == `1`";
+// Cedar: the same three attributes as principal (subject) attributes and one
+// permit policy, parsed once before timing (like the prebuilt JsonLogic rule).
+const cedarPolicy = `permit (principal, action == Action::"access", resource)
+when { principal.role == 1 && principal.department == 2 && principal.authorized == 1 };`;
+const parsed = cedar.preparsePolicySet("eligibility", { staticPolicies: cedarPolicy });
+assert.equal(parsed.type, "success", JSON.stringify(parsed));
+const cedarAction = { type: "Action", id: "access" };
+const cedarResource = { type: "Record", id: "fixture" };
+function cedarDecide(row) {
+  const principal = { type: "User", id: "subject" };
+  const answer = cedar.statefulIsAuthorized({
+    principal,
+    action: cedarAction,
+    resource: cedarResource,
+    context: {},
+    preparsedPolicySetId: "eligibility",
+    entities: [{
+      uid: principal,
+      attrs: { role: row.role, department: row.department, authorized: row.authorized },
+      parents: [],
+    }],
+  });
+  if (answer.type !== "success" || answer.response.diagnostics.errors.length) {
+    throw new Error(JSON.stringify(answer));
+  }
+  return answer.response.decision === "allow";
+}
 const engines = [
   ["JsonLogic 2.0.5", (row) => jsonLogic.apply(rule, row)],
   ["JMESPath.js 0.16.0", (row) => jmespath.search(row, query)],
+  [`Cedar ${cedar.getCedarVersion()} (cedar-wasm 4.16.0)`, cedarDecide],
 ];
 const repetitions = 1000;
 const blocks = 20;
@@ -40,13 +75,15 @@ const samples = Object.fromEntries(engines.map(([name]) => [name, []]));
 for (const [, decide] of engines) {
   for (let warm = 0; warm < 5; warm++) block(decide);
 }
+// Rotate the starting engine each block so no engine always runs first.
 for (let i = 0; i < blocks; i++) {
-  const order = i % 2 ? [...engines].reverse() : engines;
+  const order = engines.map((_, k) => engines[(k + i) % engines.length]);
   for (const [name, decide] of order) samples[name].push(block(decide));
 }
 
 console.log(JSON.stringify({
   runtime: process.version,
+  engines: engines.map(([name]) => name),
   platform: process.platform,
   architecture: process.arch,
   cpu: os.cpus()[0].model,
