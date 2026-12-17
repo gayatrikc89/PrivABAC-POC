@@ -3,7 +3,7 @@ const fs = require("node:fs");
 const os = require("node:os");
 const jsonLogic = require("./vendor/json-logic.js");
 const jmespath = require("./vendor/jmespath.js");
-const cedar = require("./vendor/cedar-wasm-4.16.0/cedar_wasm.js");
+const cedar = require("./vendor/cedar_wasm.js");
 
 // Cases come from closest-work.json; without an argument the same eight
 // records are enumerated here, so the plaintext table can be rerun alone.
